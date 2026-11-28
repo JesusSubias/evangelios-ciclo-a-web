@@ -10,100 +10,100 @@
   "pastoral": "El joven de la viñeta se atreve a contarle a Jesús que ya no sabe rezar. Ha empezado a rezar casi sin darse cuenta. También la canción empieza con el apuro que da volver a hablar después de mucho tiempo y termina con la confianza de un «Hasta mañana, Señor». Si hoy me cuesta creer, ¿qué le diría a Dios si me atreviera a hablarle de eso?",
   "meeting": {
     "title": "Si no es a ti",
-    "subtitle": "Volver a rezar en Adviento",
+    "subtitle": "Volver a hablar con Dios en Adviento",
     "duration": "70 minutos",
     "key": {
-      "title": "¿A quién se lo cuento?",
-      "text": "El joven de la viñeta mira al suelo y le confiesa a Jesús que ya no sabe rezar. Jesús está sentado a su lado. ¿En qué momento dirías que ha empezado la oración? Con esa escena en la memoria, escuchamos a Juan en el desierto y prestamos atención a ese Jesús que, según anuncia, viene hacia nosotros.",
+      "title": "Hace tiempo que no hablamos",
+      "text": "Juan pide a la gente que prepare el camino y le anuncia que viene alguien más fuerte que él. En la canción, el joven lleva meses esperando a que vuelvan las ganas de rezar. Una noche se atreve a decirle a Dios cuánto lo echa de menos. Cuando llega al estribillo y pregunta a quién contarle su duda, ya ha empezado a rezar.",
       "quote": "«Si me cuesta creer en ti, ¿a quién se lo cuento, si no es a ti?»",
       "steps": [
         {
           "title": "Escuchar",
-          "text": "Escoge una frase de la canción que hoy podrías decir en voz propia."
+          "text": "Entre las voces que oye la gente de Jerusalén, una les hace salir de casa. Juan les habla de alguien que viene detrás de él."
         },
         {
-          "title": "Mirar",
-          "text": "Fíjate en la mirada de Jesús mientras el joven intenta explicarse."
+          "title": "Salir",
+          "text": "La gente de Jerusalén se pone en camino. En la canción, quien lleva meses esperando el buen momento da por fin un paso. Esta noche llama a Dios en voz baja."
         },
         {
-          "title": "Leer",
-          "text": "Escucha cómo Juan pasa de hablar de su bautismo a anunciar al que viene."
+          "title": "Reconocer",
+          "text": "En el Jordán, la gente confiesa sus pecados. En la canción, un joven reconoce algo distinto que también le cuesta decir en voz alta. Echa de menos a Dios y, a la vez, le cuesta creer en él."
         },
         {
-          "title": "Acompañar",
-          "text": "Deja que el otro termine su frase, aunque tarde en encontrar las palabras."
+          "title": "Hablar",
+          "text": "El estribillo tiene una sorpresa. Mientras se pregunta a quién podría contarle su duda, el joven ya se la está contando a Jesús."
         },
         {
-          "title": "Rezar",
-          "text": "Lleva a tu conversación con Dios algo que te haya pasado hoy."
+          "title": "Volver",
+          "text": "Al final siguen quedando cosas por contar. Ahora el joven se despide como hacía de pequeño, con la confianza de que mañana podrá seguir hablando."
         }
       ]
     },
     "resonancesEyebrow": "Cuatro resonancias bíblicas",
-    "resonancesTitle": "Una voz en el desierto",
+    "resonancesTitle": "¿Qué puedo decirle a Dios cuando me cuesta creer?",
     "resonances": [
       {
-        "ref": "Is 40, 1-5",
-        "title": "Palabras de consuelo",
-        "quote": "Dios pide que hablen al corazón de su pueblo. En el desierto se prepara el camino por el que llegará. (Paráfrasis.)",
-        "text": "¿Qué palabras me han ayudado cuando estaba pasando una mala racha?"
+        "ref": "Is 40,3",
+        "title": "Un camino",
+        "quote": "En el desierto preparadle un camino al Señor.",
+        "text": "Isaías habla a un pueblo que lleva tiempo lejos de casa. En ese mismo desierto podrá salir al encuentro de su Dios."
       },
       {
-        "ref": "Mc 1, 4-5",
-        "title": "A la orilla del Jordán",
-        "quote": "La gente sale al encuentro de Juan, reconoce sus pecados y recibe el bautismo en el río. (Paráfrasis.)",
-        "text": "¿Qué me da confianza para reconocer que necesito volver a empezar?"
+        "ref": "Sal 61,9",
+        "title": "El desahogo",
+        "quote": "Desahogad ante él vuestro corazón.",
+        "text": "El salmista invita a decirle a Dios lo que llevamos dentro. También cabe esa frase que cuesta empezar."
       },
       {
-        "ref": "Mc 1, 7-8",
-        "title": "El que viene",
-        "quote": "Juan bautiza con agua y anuncia a alguien más fuerte que él, que bautizará con Espíritu Santo. (Paráfrasis.)",
-        "text": "¿Qué me gustaría pedirle a Jesús que hiciera en mí?"
+        "ref": "Mc 9,24",
+        "title": "La duda hecha oración",
+        "quote": "Creo, pero ayuda mi falta de fe.",
+        "text": "Un padre le pide a Jesús que ayude a su hijo. En la misma frase se atreve a pedir ayuda para su propia fe."
       },
       {
-        "ref": "2 Pe 3, 9",
-        "title": "Dios tiene paciencia",
-        "quote": "El Señor da tiempo para que todos puedan convertirse. (Paráfrasis.)",
-        "text": "¿Cómo cambia mi oración al imaginar que Dios tiene paciencia conmigo?"
+        "ref": "Rom 8,26",
+        "title": "Cuando faltan palabras",
+        "quote": "El Espíritu acude en ayuda de nuestra debilidad.",
+        "text": "Juan anuncia el bautismo con Espíritu Santo. Pablo cuenta qué hace el Espíritu en nosotros cuando apenas sabemos qué pedir."
       }
     ],
-    "synthesis": "Juan prepara a la gente para el encuentro con Jesús. En la canción, ese encuentro empieza la noche en que alguien se atreve a contarle por qué ha tardado tanto en volver.",
-    "question": "Si pudieras retomar hoy una conversación con Dios, ¿qué te gustaría contarle?",
-    "agendaTitle": "¿Cómo empieza una oración?",
+    "synthesis": "Una voz abre el camino. El que duda se atreve a hablar. El Espíritu le acompaña en su oración.",
+    "question": "Si esta noche le dijera a Dios una sola frase, ¿cuál sería?",
+    "agendaTitle": "De «Hace tiempo que no hablamos» a «Hasta mañana, Señor»",
     "agenda": [
       {
         "time": "00–08",
         "title": "Escuchar",
-        "instruction": "Escuchad la canción completa (3 min 19 s). Dejad un minuto de silencio. Quien quiera puede repetir un verso, con la misma entonación con la que se lo diría a Jesús.",
-        "question": "¿Qué frase podría hacer mía esta noche?"
+        "instruction": "Escuchad «Si no es a ti» entera (3 min 19 s), sin introducir el tema. Dejad un minuto de silencio. Volved a decir en voz alta la primera estrofa. Cada uno puede señalar el verso en el que cree que empieza la oración. Escuchad las distintas respuestas.",
+        "question": "¿En qué verso empieza a rezar?"
       },
       {
         "time": "08–20",
-        "title": "Reconocer",
-        "instruction": "Mostrad la viñeta. Por parejas, uno lee las palabras del joven y el otro las de Jesús. Cambiad los papeles y fijaos en cómo suena la pregunta de Jesús cuando la dice alguien que os conoce bien.",
-        "question": "¿Qué me sugiere que Jesús esté sentado en el suelo, a su lado?"
+        "title": "Nombrar",
+        "instruction": "Doblad una tarjeta por la mitad. Escribid por fuera «Lo dejo para luego». Dentro, si os apetece, completad «Señor, hace tiempo que quería decirte…». Cada uno guarda su tarjeta. Para conversar basta con hablar de lo que nos hace aplazar una conversación importante.",
+        "question": "¿Qué me hace esperar al «buen momento»?"
       },
       {
         "time": "20–38",
         "title": "Iluminar",
-        "instruction": "Leed Mc 1, 1-8 en voz alta. Releed los dos últimos versículos. En grupos de tres, recoged qué hace Juan, qué hace la gente y qué hará Jesús. Volved al «buen momento» que espera el protagonista de la canción.",
-        "question": "Si Jesús ya viene a mi encuentro, ¿qué estoy esperando yo para hablarle?"
+        "instruction": "Proclamad Mc 1,1–8. Por parejas, buscad qué hace la gente que sale de Jerusalén, con qué bautiza Juan y con qué bautizará el que viene detrás. Releed el último versículo junto a Rom 8,26. Volved al estribillo y dejad un momento para quien quiera relacionar los dos textos.",
+        "question": "¿Qué pueden hacer quienes van al Jordán? ¿Qué esperan recibir de Jesús?"
       },
       {
         "time": "38–58",
         "title": "Discernir",
-        "instruction": "Imaginad que un amigo, al salir de misa, os dice en voz baja: «Cuando todos dicen “creo”, a mí me cuesta». Por parejas, ensayad cómo seguiría la conversación. Cambiad los papeles. Al terminar, contad qué palabra, gesto o silencio os dio ganas de seguir hablando.",
-        "question": "¿En qué momento me he sentido escuchado?"
+        "instruction": "Una amiga comenta al salir de misa «Echo de menos rezar, pero me sonaría falso hablarle a Dios ahora». En tríos, una persona lee sus palabras, otra le contesta y la tercera escucha. Probad una segunda respuesta. Quien ha hecho de la amiga dice qué le ha ayudado a seguir hablando. Compartid en el grupo una de esas respuestas y el motivo.",
+        "question": "¿Qué respuesta le daría ganas de seguir hablando?"
       },
       {
         "time": "58–70",
-        "title": "Responder",
-        "instruction": "Repartid papel y bolígrafo. Dejad tres minutos para que cada uno escriba una primera frase a Dios. Cada cual puede guardársela. Quien quiera, que elija un momento de esta semana para retomar esa conversación. Cerrad juntos con los dos versos finales de la canción.",
-        "question": "Cuando esta noche le diga «Hasta mañana, Señor», ¿qué me gustaría contarle mañana?"
+        "title": "Elegir",
+        "instruction": "Abrid la tarjeta en silencio. Elegid una noche de los próximos siete días y un momento concreto para retomarla. Quien quiera puede escribir en el reverso qué le gustaría recordar. Para cerrar, alguien lee «Queda tanto que contarte…» y el grupo responde «Hasta mañana, Señor». En la próxima reunión se podrá comentar cómo ha ido.",
+        "question": "¿Cuándo podré retomar esa conversación?"
       }
     ],
-    "criterion": "Cada persona decide qué comparte. Quien anima el grupo deja sitio al silencio y agradece la confianza de quien toma la palabra.",
-    "deckPublicPath": "assets/presentations/2026-12-06-si-no-es-a-ti.pptx?portada=2"
+    "criterion": "La tarjeta es personal. Cada uno decide si quiere hablar, escuchar en silencio o rezar con sus propias palabras.",
+    "deckPublicPath": "assets/presentations/2026-12-06-si-no-es-a-ti.pptx?reunion=3"
   },
   "gospel": {
     "summary": [
