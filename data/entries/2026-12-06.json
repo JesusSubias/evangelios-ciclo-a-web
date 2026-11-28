@@ -8,7 +8,103 @@
     }
   ],
   "pastoral": "El joven de la viñeta se atreve a contarle a Jesús que ya no sabe rezar. Ha empezado a rezar casi sin darse cuenta. También la canción empieza con el apuro que da volver a hablar después de mucho tiempo y termina con la confianza de un «Hasta mañana, Señor». Si hoy me cuesta creer, ¿qué le diría a Dios si me atreviera a hablarle de eso?",
-  "meeting": null,
+  "meeting": {
+    "title": "Si no es a ti",
+    "subtitle": "Volver a rezar en Adviento",
+    "duration": "70 minutos",
+    "key": {
+      "title": "¿A quién se lo cuento?",
+      "text": "El joven de la viñeta mira al suelo y le confiesa a Jesús que ya no sabe rezar. Jesús está sentado a su lado. ¿En qué momento dirías que ha empezado la oración? Con esa escena en la memoria, escuchamos a Juan en el desierto y prestamos atención a ese Jesús que, según anuncia, viene hacia nosotros.",
+      "quote": "«Si me cuesta creer en ti, ¿a quién se lo cuento, si no es a ti?»",
+      "steps": [
+        {
+          "title": "Escuchar",
+          "text": "Escoge una frase de la canción que hoy podrías decir en voz propia."
+        },
+        {
+          "title": "Mirar",
+          "text": "Fíjate en la mirada de Jesús mientras el joven intenta explicarse."
+        },
+        {
+          "title": "Leer",
+          "text": "Escucha cómo Juan pasa de hablar de su bautismo a anunciar al que viene."
+        },
+        {
+          "title": "Acompañar",
+          "text": "Deja que el otro termine su frase, aunque tarde en encontrar las palabras."
+        },
+        {
+          "title": "Rezar",
+          "text": "Lleva a tu conversación con Dios algo que te haya pasado hoy."
+        }
+      ]
+    },
+    "resonancesEyebrow": "Cuatro resonancias bíblicas",
+    "resonancesTitle": "Una voz en el desierto",
+    "resonances": [
+      {
+        "ref": "Is 40, 1-5",
+        "title": "Palabras de consuelo",
+        "quote": "Dios pide que hablen al corazón de su pueblo. En el desierto se prepara el camino por el que llegará. (Paráfrasis.)",
+        "text": "¿Qué palabras me han ayudado cuando estaba pasando una mala racha?"
+      },
+      {
+        "ref": "Mc 1, 4-5",
+        "title": "A la orilla del Jordán",
+        "quote": "La gente sale al encuentro de Juan, reconoce sus pecados y recibe el bautismo en el río. (Paráfrasis.)",
+        "text": "¿Qué me da confianza para reconocer que necesito volver a empezar?"
+      },
+      {
+        "ref": "Mc 1, 7-8",
+        "title": "El que viene",
+        "quote": "Juan bautiza con agua y anuncia a alguien más fuerte que él, que bautizará con Espíritu Santo. (Paráfrasis.)",
+        "text": "¿Qué me gustaría pedirle a Jesús que hiciera en mí?"
+      },
+      {
+        "ref": "2 Pe 3, 9",
+        "title": "Dios tiene paciencia",
+        "quote": "El Señor da tiempo para que todos puedan convertirse. (Paráfrasis.)",
+        "text": "¿Cómo cambia mi oración al imaginar que Dios tiene paciencia conmigo?"
+      }
+    ],
+    "synthesis": "Juan prepara a la gente para el encuentro con Jesús. En la canción, ese encuentro empieza la noche en que alguien se atreve a contarle por qué ha tardado tanto en volver.",
+    "question": "Si pudieras retomar hoy una conversación con Dios, ¿qué te gustaría contarle?",
+    "agendaTitle": "¿Cómo empieza una oración?",
+    "agenda": [
+      {
+        "time": "00–08",
+        "title": "Escuchar",
+        "instruction": "Escuchad la canción completa (3 min 19 s). Dejad un minuto de silencio. Quien quiera puede repetir un verso, con la misma entonación con la que se lo diría a Jesús.",
+        "question": "¿Qué frase podría hacer mía esta noche?"
+      },
+      {
+        "time": "08–20",
+        "title": "Reconocer",
+        "instruction": "Mostrad la viñeta. Por parejas, uno lee las palabras del joven y el otro las de Jesús. Cambiad los papeles y fijaos en cómo suena la pregunta de Jesús cuando la dice alguien que os conoce bien.",
+        "question": "¿Qué me sugiere que Jesús esté sentado en el suelo, a su lado?"
+      },
+      {
+        "time": "20–38",
+        "title": "Iluminar",
+        "instruction": "Leed Mc 1, 1-8 en voz alta. Releed los dos últimos versículos. En grupos de tres, recoged qué hace Juan, qué hace la gente y qué hará Jesús. Volved al «buen momento» que espera el protagonista de la canción.",
+        "question": "Si Jesús ya viene a mi encuentro, ¿qué estoy esperando yo para hablarle?"
+      },
+      {
+        "time": "38–58",
+        "title": "Discernir",
+        "instruction": "Imaginad que un amigo, al salir de misa, os dice en voz baja: «Cuando todos dicen “creo”, a mí me cuesta». Por parejas, ensayad cómo seguiría la conversación. Cambiad los papeles. Al terminar, contad qué palabra, gesto o silencio os dio ganas de seguir hablando.",
+        "question": "¿En qué momento me he sentido escuchado?"
+      },
+      {
+        "time": "58–70",
+        "title": "Responder",
+        "instruction": "Repartid papel y bolígrafo. Dejad tres minutos para que cada uno escriba una primera frase a Dios. Cada cual puede guardársela. Quien quiera, que elija un momento de esta semana para retomar esa conversación. Cerrad juntos con los dos versos finales de la canción.",
+        "question": "Cuando esta noche le diga «Hasta mañana, Señor», ¿qué me gustaría contarle mañana?"
+      }
+    ],
+    "criterion": "Cada persona decide qué comparte. Quien anima el grupo deja sitio al silencio y agradece la confianza de quien toma la palabra.",
+    "deckPublicPath": "assets/presentations/2026-12-06-si-no-es-a-ti.pptx"
+  },
   "gospel": {
     "summary": [
       "Marcos abre su Evangelio en el desierto. Allí Juan el Bautista invita a preparar el camino del Señor. Desde Judea y Jerusalén acuden personas que reconocen sus pecados y se dejan bautizar en el Jordán. Juan les anuncia que detrás de él viene alguien más fuerte. Él los ha bautizado con agua y el que viene los bautizará con Espíritu Santo.",

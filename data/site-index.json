@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T08:52:21.551247+00:00",
+  "generatedAt": "2026-11-28T08:59:51.617310+00:00",
   "cutoff": "2026-12-06",
   "title": "Evangelios del domingo",
   "bibleContent": {
@@ -1640,7 +1640,7 @@
         "fit": "contain",
         "textTranscript": "El joven dice «Señor, creo que ya no sé rezar». Jesús responde «¿Y a quién se lo estás contando?»."
       },
-      "meetingAvailable": false,
+      "meetingAvailable": true,
       "payloadPath": "data/entries/2026-12-06.json",
       "song": {
         "title": "Si no es a ti",
