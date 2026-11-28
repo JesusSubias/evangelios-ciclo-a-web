@@ -1,4 +1,4 @@
-const APP_VERSION = "20261128-adviento-b-v85";
+const APP_VERSION = "20261128-adviento-b-v86";
 const CACHE_PREFIX = "evgl-";
 const SHELL_CACHE = `${CACHE_PREFIX}shell-${APP_VERSION}`;
 const RUNTIME_CACHE = `${CACHE_PREFIX}runtime-${APP_VERSION}`;

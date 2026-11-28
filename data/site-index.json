@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T08:45:35.379199+00:00",
+  "generatedAt": "2026-11-28T08:52:21.551247+00:00",
   "cutoff": "2026-12-06",
   "title": "Evangelios del domingo",
   "bibleContent": {
@@ -14,16 +14,14 @@
   "summary": {
     "cycleEntries": 54,
     "songRecords": 59,
-    "cycleAudioFound": 53,
-    "cycleAudioMissing": 1,
+    "cycleAudioFound": 54,
+    "cycleAudioMissing": 0,
     "imagesFound": 54,
     "editorialImagesFound": 54,
     "chordPdfsFound": 0
   },
   "missing": {
-    "cycleAudio": [
-      "2026-12-06"
-    ]
+    "cycleAudio": []
   },
   "songs": [
     {
@@ -495,7 +493,7 @@
       "title": "Si no es a ti",
       "targetDate": "2026-12-06",
       "includedInCycle": true,
-      "audioPublicPath": null,
+      "audioPublicPath": "assets/audio/2026-12-06-si-no-es-a-ti.mp3",
       "chordsPdfPublicPath": null
     }
   ],
@@ -1646,7 +1644,7 @@
       "payloadPath": "data/entries/2026-12-06.json",
       "song": {
         "title": "Si no es a ti",
-        "audioPublicPath": null
+        "audioPublicPath": "assets/audio/2026-12-06-si-no-es-a-ti.mp3"
       }
     }
   ],
