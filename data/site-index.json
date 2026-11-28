@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-21T07:40:56.604928+00:00",
-  "cutoff": "2026-11-29",
+  "generatedAt": "2026-11-28T08:45:35.379199+00:00",
+  "cutoff": "2026-12-06",
   "title": "Evangelios del domingo",
   "bibleContent": {
     "kind": "summary",
@@ -12,16 +12,18 @@
     "audioPolicy": "mp3/m4a/mp4/opus publicados; WAV reservado como master opcional"
   },
   "summary": {
-    "cycleEntries": 53,
-    "songRecords": 58,
+    "cycleEntries": 54,
+    "songRecords": 59,
     "cycleAudioFound": 53,
-    "cycleAudioMissing": 0,
-    "imagesFound": 53,
-    "editorialImagesFound": 53,
+    "cycleAudioMissing": 1,
+    "imagesFound": 54,
+    "editorialImagesFound": 54,
     "chordPdfsFound": 0
   },
   "missing": {
-    "cycleAudio": []
+    "cycleAudio": [
+      "2026-12-06"
+    ]
   },
   "songs": [
     {
@@ -486,6 +488,14 @@
       "targetDate": "2026-11-29",
       "includedInCycle": true,
       "audioPublicPath": "assets/audio/2026-11-29-que-ganas-de-verte.mp3",
+      "chordsPdfPublicPath": null
+    },
+    {
+      "index": 59,
+      "title": "Si no es a ti",
+      "targetDate": "2026-12-06",
+      "includedInCycle": true,
+      "audioPublicPath": null,
       "chordsPdfPublicPath": null
     }
   ],
@@ -1614,10 +1624,34 @@
         "title": "Qué ganas de verte",
         "audioPublicPath": "assets/audio/2026-11-29-que-ganas-de-verte.mp3"
       }
+    },
+    {
+      "id": "2026-12-06",
+      "index": 54,
+      "isoDate": "2026-12-06",
+      "dateLabel": "6 de diciembre de 2026",
+      "denomination": "II Domingo de Adviento",
+      "fullTitle": "Domingo 6 de diciembre de 2026 - II Domingo de Adviento - Ciclo B",
+      "cycle": "B",
+      "cycleYear": "2026-2027",
+      "season": "Adviento",
+      "refs": "Mc 1, 1-8",
+      "image": {
+        "publicPath": "assets/images/editorial/2026-12-06-si-no-es-a-ti.webp",
+        "variant": "editorial",
+        "fit": "contain",
+        "textTranscript": "El joven dice «Señor, creo que ya no sé rezar». Jesús responde «¿Y a quién se lo estás contando?»."
+      },
+      "meetingAvailable": false,
+      "payloadPath": "data/entries/2026-12-06.json",
+      "song": {
+        "title": "Si no es a ti",
+        "audioPublicPath": null
+      }
     }
   ],
   "dataArchitecture": {
     "strategy": "index-plus-entry-payloads",
-    "entryPayloadCount": 53
+    "entryPayloadCount": 54
   }
 }
