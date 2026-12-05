@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-28T08:59:51.617310+00:00",
-  "cutoff": "2026-12-06",
+  "generatedAt": "2026-12-05T08:00:53.134596+00:00",
+  "cutoff": "2026-12-13",
   "title": "Evangelios del domingo",
   "bibleContent": {
     "kind": "summary",
@@ -12,12 +12,12 @@
     "audioPolicy": "mp3/m4a/mp4/opus publicados; WAV reservado como master opcional"
   },
   "summary": {
-    "cycleEntries": 54,
-    "songRecords": 59,
-    "cycleAudioFound": 54,
+    "cycleEntries": 55,
+    "songRecords": 60,
+    "cycleAudioFound": 55,
     "cycleAudioMissing": 0,
-    "imagesFound": 54,
-    "editorialImagesFound": 54,
+    "imagesFound": 55,
+    "editorialImagesFound": 55,
     "chordPdfsFound": 0
   },
   "missing": {
@@ -494,6 +494,14 @@
       "targetDate": "2026-12-06",
       "includedInCycle": true,
       "audioPublicPath": "assets/audio/2026-12-06-si-no-es-a-ti.mp3",
+      "chordsPdfPublicPath": null
+    },
+    {
+      "index": 60,
+      "title": "Que se me note",
+      "targetDate": "2026-12-13",
+      "includedInCycle": true,
+      "audioPublicPath": "assets/audio/2026-12-13-que-se-me-note.mp3",
       "chordsPdfPublicPath": null
     }
   ],
@@ -1646,10 +1654,34 @@
         "title": "Si no es a ti",
         "audioPublicPath": "assets/audio/2026-12-06-si-no-es-a-ti.mp3"
       }
+    },
+    {
+      "id": "2026-12-13",
+      "index": 55,
+      "isoDate": "2026-12-13",
+      "dateLabel": "13 de diciembre de 2026",
+      "denomination": "III Domingo de Adviento (Gaudete)",
+      "fullTitle": "Domingo 13 de diciembre de 2026 - III Domingo de Adviento (Gaudete) - Ciclo B",
+      "cycle": "B",
+      "cycleYear": "2026-2027",
+      "season": "Adviento",
+      "refs": "Jn 1, 6-8. 19-28",
+      "image": {
+        "publicPath": "assets/images/editorial/2026-12-13-que-se-me-note.webp",
+        "variant": "editorial",
+        "fit": "contain",
+        "alt": "Un joven mira las luces de Navidad mientras Jesús le saluda discretamente desde un muro."
+      },
+      "meetingAvailable": true,
+      "payloadPath": "data/entries/2026-12-13.json",
+      "song": {
+        "title": "Que se me note",
+        "audioPublicPath": "assets/audio/2026-12-13-que-se-me-note.mp3"
+      }
     }
   ],
   "dataArchitecture": {
     "strategy": "index-plus-entry-payloads",
-    "entryPayloadCount": 54
+    "entryPayloadCount": 55
   }
 }
