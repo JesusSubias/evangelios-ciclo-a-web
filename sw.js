@@ -1,4 +1,4 @@
-const APP_VERSION = "20261207-gaudete-video-v89";
+const APP_VERSION = "20261207-gaudete-video-v90";
 const CACHE_PREFIX = "evgl-";
 const SHELL_CACHE = `${CACHE_PREFIX}shell-${APP_VERSION}`;
 const RUNTIME_CACHE = `${CACHE_PREFIX}runtime-${APP_VERSION}`;
