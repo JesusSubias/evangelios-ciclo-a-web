@@ -119,6 +119,8 @@
     ]
   },
   "song": {
+    "videoPublicPath": "assets/video/2026-12-13-que-se-me-note-720p.mp4",
+    "videoPosterPublicPath": "assets/video/2026-12-13-que-se-me-note.webp",
     "lyrics": [
       {
         "lines": [
