@@ -61,7 +61,7 @@ const seasonColors = {
 };
 
 const app = document.querySelector("#app");
-const DATA_VERSION = "20261205-gaudete-b-v88";
+const DATA_VERSION = "20261207-gaudete-video-v89";
 // Activate only after verifying ownership, a private dashboard and aggregate-only storage.
 const GOATCOUNTER_ENDPOINT = "https://evangelios-ciclo-a.goatcounter.com/count";
 const ENTRY_CONTENT_SCHEMA = "integrated-gospel-v2";
@@ -996,6 +996,8 @@ function renderMeeting(meeting) {
 
 function renderSongAudio(entry) {
   const audioPath = versionedAssetPath(entry.song.audioPublicPath);
+  const videoPath = versionedAssetPath(entry.song.videoPublicPath);
+  const posterPath = versionedAssetPath(entry.song.videoPosterPublicPath);
   return `
     <section class="song-audio" aria-label="Reproductor de ${escapeHtml(entry.song.title)}">
       <div class="song-header">
@@ -1019,6 +1021,15 @@ function renderSongAudio(entry) {
           </div>
         `}
       </div>
+      ${videoPath ? `
+        <div class="song-video">
+          <button type="button" class="song-video-trigger" data-song-video="${escapeHtml(videoPath)}">
+            <img src="${escapeHtml(posterPath)}" alt="" width="640" height="360" loading="lazy" decoding="async">
+            <span>▶ &nbsp; Ver el videoclip</span>
+          </button>
+          <div class="song-video-player" hidden></div>
+        </div>
+      ` : ""}
     </section>
   `;
 }
@@ -1081,6 +1092,37 @@ function handleAppInput(event) {
 }
 
 function handleAppClick(event) {
+  const videoTrigger = event.target.closest("[data-song-video]");
+  if (videoTrigger && app.contains(videoTrigger)) {
+    const section = videoTrigger.closest(".song-audio");
+    const slot = section.querySelector(".song-video-player");
+    const audio = section.querySelector("audio");
+    const video = document.createElement("video");
+    video.controls = true;
+    video.playsInline = true;
+    video.preload = "none";
+    video.poster = videoTrigger.querySelector("img").src;
+    video.setAttribute("aria-label", "Videoclip de la canción, con letra");
+    video.tabIndex = 0;
+    video.addEventListener("play", () => audio?.pause());
+    audio?.addEventListener("play", () => video.pause());
+    video.addEventListener("error", () => {
+      const error = document.createElement("p");
+      error.setAttribute("role", "status");
+      error.textContent = "No se ha podido cargar el vídeo. Comprueba tu conexión e inténtalo de nuevo.";
+      slot.replaceChildren(error);
+      videoTrigger.hidden = false;
+      videoTrigger.focus({ preventScroll: true });
+    }, { once: true });
+    slot.replaceChildren(video);
+    slot.hidden = false;
+    videoTrigger.hidden = true;
+    video.src = videoTrigger.dataset.songVideo;
+    audio?.pause();
+    video.focus({ preventScroll: true });
+    video.play().catch(() => {});
+    return;
+  }
   const control = event.target.closest("[data-open-privacy], [data-close-privacy], [data-close-image], [data-open-image], [data-season], [data-entry], [data-calendar-toggle], [data-bookmark-toggle], [data-offline-toggle], [data-settings-toggle], [data-setting], [data-calendar-shift], [data-calendar-entry], [data-tab], [data-retry-entry], #toggleLyrics");
   if (!control || !app.contains(control)) return;
 

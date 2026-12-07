@@ -1,4 +1,4 @@
-const APP_VERSION = "20261205-gaudete-b-v88";
+const APP_VERSION = "20261207-gaudete-video-v89";
 const CACHE_PREFIX = "evgl-";
 const SHELL_CACHE = `${CACHE_PREFIX}shell-${APP_VERSION}`;
 const RUNTIME_CACHE = `${CACHE_PREFIX}runtime-${APP_VERSION}`;
@@ -165,12 +165,107 @@ async function serveAudio(request) {
   return fetch(request);
 }
 
+// Keep the progressive MP4 available as one byte-addressable video although
+// the static deployment transports the asset in smaller files.
+const G_VID_PATH = "assets/video/2026-12-13-que-se-me-note-720p";
+const G_VID_SIZE = 38295335;
+const G_VID_PART_BYTES = 9216000;
+
+async function gaudeteVideo(request, url) {
+  const range = request.headers.get("Range");
+  const match = range && /^bytes=(\d*)-(\d*)$/i.exec(range.trim());
+  let start = 0;
+  let end = G_VID_SIZE - 1;
+  if (match?.[1]) {
+    start = Number(match[1]);
+    if (match[2]) end = Math.min(end, Number(match[2]));
+  } else if (match?.[2]) {
+    start = Math.max(0, G_VID_SIZE - Number(match[2]));
+  }
+  if ((range && (!match || (!match[1] && !match[2]))) || start > end) {
+    return new Response(null, { status: 416, headers: { "Content-Range": `bytes */${G_VID_SIZE}` } });
+  }
+  const headers = new Headers({
+    "Content-Type": "video/mp4",
+    "Accept-Ranges": "bytes",
+    "Content-Length": String(end - start + 1),
+  });
+  if (range) headers.set("Content-Range", `bytes ${start}-${end}/${G_VID_SIZE}`);
+  let position = start;
+  let reader = null;
+  let cancelled = false;
+  const abort = new AbortController();
+  const stream = new ReadableStream({
+    async pull(controller) {
+      try {
+        while (!cancelled) {
+          if (reader) {
+            const { done, value } = await reader.read();
+            if (cancelled) return;
+            if (!done) {
+              controller.enqueue(value);
+              return;
+            }
+            reader = null;
+          }
+          if (position > end) {
+            controller.close();
+            return;
+          }
+          const index = Math.floor(position / G_VID_PART_BYTES);
+          const base = index * G_VID_PART_BYTES;
+          const partSize = Math.min(G_VID_PART_BYTES, G_VID_SIZE - base);
+          const first = position - base;
+          const last = Math.min(partSize - 1, end - base);
+          const partUrl = scopedUrl(`${G_VID_PATH}.part${index}${url.search}`);
+          const partial = first !== 0 || last !== partSize - 1;
+          const source = await fetch(partUrl, {
+            signal: abort.signal,
+            headers: partial ? { Range: `bytes=${first}-${last}` } : {},
+          });
+          if (cancelled) return;
+          if (!source.ok || !source.body) throw new Error("Vídeo no disponible");
+          if (source.status === 206) {
+            if (source.headers.get("Content-Range") !== `bytes ${first}-${last}/${partSize}`) {
+              throw new Error("Intervalo de vídeo inesperado");
+            }
+            reader = source.body.getReader();
+          } else if (partial) {
+            const bytes = await source.arrayBuffer();
+            if (cancelled) return;
+            if (bytes.byteLength !== partSize) throw new Error("Tamaño de vídeo inesperado");
+            controller.enqueue(new Uint8Array(bytes, first, last - first + 1));
+            position = base + last + 1;
+            return;
+          } else {
+            reader = source.body.getReader();
+          }
+          position = base + last + 1;
+        }
+      } catch (error) {
+        if (!cancelled) controller.error(error);
+      }
+    },
+    cancel() {
+      cancelled = true;
+      abort.abort();
+      return reader?.cancel().catch(() => {});
+    },
+  });
+  return new Response(stream, { status: range ? 206 : 200, headers });
+}
+
 self.addEventListener("fetch", (event) => {
   const { request } = event;
   if (request.method !== "GET") return;
 
   const url = new URL(request.url);
   if (url.origin !== self.location.origin || !url.pathname.startsWith(new URL(self.registration.scope).pathname)) return;
+
+  if (url.pathname === new URL(scopedUrl(`${G_VID_PATH}.mp4`)).pathname) {
+    event.respondWith(gaudeteVideo(request, url));
+    return;
+  }
 
   if (request.mode === "navigate") {
     event.respondWith(networkFirst(request, "index.html"));
