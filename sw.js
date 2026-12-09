@@ -1,4 +1,4 @@
-const APP_VERSION = "20261207-gaudete-video-v90";
+const APP_VERSION = "20261209-gaudete-video-v91";
 const CACHE_PREFIX = "evgl-";
 const SHELL_CACHE = `${CACHE_PREFIX}shell-${APP_VERSION}`;
 const RUNTIME_CACHE = `${CACHE_PREFIX}runtime-${APP_VERSION}`;
@@ -167,11 +167,13 @@ async function serveAudio(request) {
 
 // Keep the progressive MP4 available as one byte-addressable video although
 // the static deployment transports the asset in smaller files.
-const G_VID_PATH = "assets/video/2026-12-13-que-se-me-note-720p";
-const G_VID_SIZE = 38295335;
-const G_VID_PART_BYTES = 9216000;
-
-async function gaudeteVideo(request, url) {
+const G_VIDS = [
+  { path: "assets/video/2026-12-13-que-se-me-note-720p", size: 38295335, partBytes: 9216000 },
+  { path: "assets/video/2026-12-13-que-se-me-note-revisado-720p", size: 55123040, partBytes: 2400000 },
+];
+ 
+async function gaudeteVideo(request, url, video) {
+  const { path: G_VID_PATH, size: G_VID_SIZE, partBytes: G_VID_PART_BYTES } = video;
   const range = request.headers.get("Range");
   const match = range && /^bytes=(\d*)-(\d*)$/i.exec(range.trim());
   let start = 0;
@@ -262,8 +264,9 @@ self.addEventListener("fetch", (event) => {
   const url = new URL(request.url);
   if (url.origin !== self.location.origin || !url.pathname.startsWith(new URL(self.registration.scope).pathname)) return;
 
-  if (url.pathname === new URL(scopedUrl(`${G_VID_PATH}.mp4`)).pathname) {
-    event.respondWith(gaudeteVideo(request, url));
+  const gaudete = G_VIDS.find((video) => url.pathname === new URL(scopedUrl(`${video.path}.mp4`)).pathname);
+  if (gaudete) {
+    event.respondWith(gaudeteVideo(request, url, gaudete));
     return;
   }
 
