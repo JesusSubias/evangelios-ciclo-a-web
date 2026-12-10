@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-05T08:00:53.134596+00:00",
-  "cutoff": "2026-12-13",
+  "generatedAt": "2026-12-10T11:25:40.253240+00:00",
+  "cutoff": "2026-12-20",
   "title": "Evangelios del domingo",
   "bibleContent": {
     "kind": "summary",
@@ -12,16 +12,21 @@
     "audioPolicy": "mp3/m4a/mp4/opus publicados; WAV reservado como master opcional"
   },
   "summary": {
-    "cycleEntries": 55,
-    "songRecords": 60,
+    "cycleEntries": 56,
+    "songRecords": 61,
     "cycleAudioFound": 55,
-    "cycleAudioMissing": 0,
-    "imagesFound": 55,
-    "editorialImagesFound": 55,
+    "cycleAudioMissing": 1,
+    "imagesFound": 56,
+    "editorialImagesFound": 56,
     "chordPdfsFound": 0
   },
   "missing": {
-    "cycleAudio": []
+    "cycleAudio": [
+      {
+        "date": "2026-12-20",
+        "title": "Cuando el ángel se marcha"
+      }
+    ]
   },
   "songs": [
     {
@@ -502,6 +507,14 @@
       "targetDate": "2026-12-13",
       "includedInCycle": true,
       "audioPublicPath": "assets/audio/2026-12-13-que-se-me-note.mp3",
+      "chordsPdfPublicPath": null
+    },
+    {
+      "index": 61,
+      "title": "Cuando el ángel se marcha",
+      "targetDate": "2026-12-20",
+      "includedInCycle": true,
+      "audioPublicPath": null,
       "chordsPdfPublicPath": null
     }
   ],
@@ -1680,10 +1693,35 @@
         "videoPublicPath": "assets/video/2026-12-13-que-se-me-note-solista-720p.mp4",
         "videoPosterPublicPath": "assets/video/2026-12-13-que-se-me-note.webp"
       }
+    },
+    {
+      "id": "2026-12-20",
+      "index": 56,
+      "isoDate": "2026-12-20",
+      "dateLabel": "20 de diciembre de 2026",
+      "denomination": "IV Domingo de Adviento",
+      "fullTitle": "Domingo 20 de diciembre de 2026 - IV Domingo de Adviento - Ciclo B",
+      "cycle": "B",
+      "cycleYear": "2026-2027",
+      "season": "Adviento",
+      "refs": "Lc 1, 26-38",
+      "image": {
+        "publicPath": "assets/images/editorial/2026-12-20-cuando-el-angel-se-marcha.webp",
+        "variant": "editorial",
+        "fit": "contain",
+        "textTranscript": "«¿Te fías de mí?». «De ti, sí. De la gravedad, no».",
+        "alt": "En una dinámica de confianza, una participante se deja caer. A su lado, una mujer abre los brazos y su marido permanece tieso, mirándola de reojo."
+      },
+      "meetingAvailable": true,
+      "payloadPath": "data/entries/2026-12-20.json",
+      "song": {
+        "title": "Cuando el ángel se marcha",
+        "audioPublicPath": null
+      }
     }
   ],
   "dataArchitecture": {
     "strategy": "index-plus-entry-payloads",
-    "entryPayloadCount": 55
+    "entryPayloadCount": 56
   }
 }
