@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T11:25:40.253240+00:00",
+  "generatedAt": "2026-12-10T12:16:52.516658+00:00",
   "cutoff": "2026-12-20",
   "title": "Evangelios del domingo",
   "bibleContent": {
@@ -14,19 +14,14 @@
   "summary": {
     "cycleEntries": 56,
     "songRecords": 61,
-    "cycleAudioFound": 55,
-    "cycleAudioMissing": 1,
+    "cycleAudioFound": 56,
+    "cycleAudioMissing": 0,
     "imagesFound": 56,
     "editorialImagesFound": 56,
     "chordPdfsFound": 0
   },
   "missing": {
-    "cycleAudio": [
-      {
-        "date": "2026-12-20",
-        "title": "Cuando el ángel se marcha"
-      }
-    ]
+    "cycleAudio": []
   },
   "songs": [
     {
@@ -514,7 +509,7 @@
       "title": "Cuando el ángel se marcha",
       "targetDate": "2026-12-20",
       "includedInCycle": true,
-      "audioPublicPath": null,
+      "audioPublicPath": "assets/audio/Cuando el ángel se marcha.mp3",
       "chordsPdfPublicPath": null
     }
   ],
@@ -1716,7 +1711,7 @@
       "payloadPath": "data/entries/2026-12-20.json",
       "song": {
         "title": "Cuando el ángel se marcha",
-        "audioPublicPath": null
+        "audioPublicPath": "assets/audio/Cuando el ángel se marcha.mp3"
       }
     }
   ],
