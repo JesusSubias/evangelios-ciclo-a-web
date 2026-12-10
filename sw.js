@@ -1,4 +1,4 @@
-const APP_VERSION = "20261209-gaudete-video-v92";
+const APP_VERSION = "20261210-gaudete-video-v93";
 const CACHE_PREFIX = "evgl-";
 const SHELL_CACHE = `${CACHE_PREFIX}shell-${APP_VERSION}`;
 const RUNTIME_CACHE = `${CACHE_PREFIX}runtime-${APP_VERSION}`;
@@ -170,6 +170,7 @@ async function serveAudio(request) {
 const G_VIDS = [
   { path: "assets/video/2026-12-13-que-se-me-note-720p", size: 38295335, partBytes: 9216000 },
   { path: "assets/video/2026-12-13-que-se-me-note-revisado-720p", size: 55123040, partBytes: 2400000 },
+  { path: "assets/video/2026-12-13-que-se-me-note-solista-720p", size: 53419259, partBytes: 2400000 },
 ];
  
 async function gaudeteVideo(request, url, video) {
