@@ -61,7 +61,7 @@ const seasonColors = {
 };
 
 const app = document.querySelector("#app");
-const DATA_VERSION = "20261210-adviento-iv-v94";
+const DATA_VERSION = "20261212-letra-ipad-v95";
 // Activate only after verifying ownership, a private dashboard and aggregate-only storage.
 const GOATCOUNTER_ENDPOINT = "https://evangelios-ciclo-a.goatcounter.com/count";
 const ENTRY_CONTENT_SCHEMA = "integrated-gospel-v2";
@@ -499,12 +499,12 @@ function ensureShell() {
     <main class="app-layout">
       <section class="reader" aria-label="Ficha dominical">
         <div class="reader-intro-region"></div>
-        <div class="responsive-audio-slot" aria-label="Reproductor de la ficha"></div>
+        <aside class="song-panel" aria-label="Canción y letra">
+          <div class="responsive-audio-slot" aria-label="Reproductor de la ficha"></div>
+          <div class="song-lyrics-region"></div>
+        </aside>
         <div class="reader-body-region"></div>
       </section>
-      <aside class="song-panel" aria-label="Canción y letra">
-        <div class="song-lyrics-region"></div>
-      </aside>
       <aside class="sidebar" aria-label="Índice de domingos">
         <div class="sidebar-region"></div>
       </aside>

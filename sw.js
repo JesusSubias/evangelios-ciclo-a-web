@@ -1,4 +1,4 @@
-const APP_VERSION = "20261210-adviento-iv-v94";
+const APP_VERSION = "20261212-letra-ipad-v95";
 const CACHE_PREFIX = "evgl-";
 const SHELL_CACHE = `${CACHE_PREFIX}shell-${APP_VERSION}`;
 const RUNTIME_CACHE = `${CACHE_PREFIX}runtime-${APP_VERSION}`;

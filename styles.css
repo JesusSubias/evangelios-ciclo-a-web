@@ -403,8 +403,8 @@ a {
 
 .app-layout {
   display: grid;
-  grid-template-columns: minmax(260px, 310px) minmax(420px, 1fr) minmax(320px, 390px);
-  grid-template-areas: "sidebar reader song";
+  grid-template-columns: minmax(260px, 310px) minmax(740px, 1fr);
+  grid-template-areas: "sidebar reader";
   min-height: calc(100vh - 70px);
 }
 
@@ -425,18 +425,20 @@ a {
 }
 
 .song-panel {
-  grid-area: song;
-  z-index: 1;
+  grid-column: 2;
+  grid-row: 1 / span 2;
   min-width: 0;
   border-left: 1px solid var(--line);
-  background: transparent;
-  padding: 240px 22px 32px;
+  background: rgba(255, 252, 246, 0.96);
+  padding: 26px 22px 32px;
+}
+
+.song-panel .song-lyrics-region {
+  margin-top: 24px;
 }
 
 .reader {
   grid-area: reader;
-  grid-column: 2 / 4;
-  grid-row: 1;
   display: grid;
   grid-template-columns: minmax(420px, 1fr) minmax(320px, 390px);
   grid-template-rows: auto 1fr;
@@ -525,17 +527,7 @@ a {
 }
 
 .responsive-audio-slot {
-  position: sticky;
-  top: 70px;
-  z-index: 2;
-  display: block;
-  grid-column: 2;
-  grid-row: 1 / span 2;
-  align-self: start;
   min-width: 0;
-  border-left: 1px solid var(--line);
-  background: rgba(255, 252, 246, 0.96);
-  padding: 26px 22px 0;
 }
 
 .search-box {
@@ -1514,33 +1506,31 @@ svg {
 @media (max-width: 1320px) {
   .app-layout {
     grid-template-columns: minmax(240px, 290px) minmax(0, 1fr);
-    grid-template-areas:
-      "sidebar reader"
-      "sidebar song";
-  }
-
-  .song-panel {
-    position: static;
-    z-index: auto;
-    height: auto;
-    border-top: 1px solid var(--line);
-    border-left: 0;
-    background: rgba(255, 252, 246, 0.74);
-    padding: 26px 22px 32px;
-  }
-
-  .reader,
-  .song-panel {
-    width: 100%;
-    max-width: 700px;
-    justify-self: center;
   }
 
   .reader {
-    grid-column: auto;
-    grid-row: auto;
-    display: block;
+    width: 100%;
+    max-width: 700px;
+    justify-self: center;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto auto auto auto;
     padding: 24px;
+  }
+
+  .song-panel {
+    display: contents;
+  }
+
+  .reader-body-region {
+    grid-row: 3;
+  }
+
+  .song-panel .song-lyrics-region {
+    grid-row: 4;
+    margin-top: 28px;
+    padding-top: 24px;
+    border-top: 1px solid var(--line);
   }
 
   .reader-intro-region,
@@ -1549,12 +1539,7 @@ svg {
   }
 
   .responsive-audio-slot {
-    position: static;
-    z-index: auto;
-    display: block;
-    border-left: 0;
-    background: transparent;
-    padding: 0;
+    grid-row: 2;
     margin: 20px 0 24px;
   }
 
@@ -1595,24 +1580,15 @@ svg {
   }
 
   .reader,
-  .song-panel,
   .sidebar {
     width: 100%;
     max-width: 760px;
     margin-inline: auto;
   }
 
-  .sidebar,
-  .song-panel {
+  .sidebar {
     position: static;
     height: auto;
-  }
-
-  .song-panel {
-    border-left: 0;
-  }
-
-  .sidebar {
     border-top: 1px solid var(--line);
     border-right: 0;
   }
@@ -1661,12 +1637,6 @@ svg {
     display: block;
   }
 
-  .sidebar,
-  .song-panel {
-    position: static;
-    height: auto;
-  }
-
   .sidebar {
     border-right: 0;
     border-top: 1px solid var(--line);
@@ -1681,10 +1651,6 @@ svg {
   .reading-measure {
     max-width: none;
     margin-inline: 0;
-  }
-
-  .song-panel {
-    padding: 20px 16px 30px;
   }
 
   .entry-list {
