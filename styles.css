@@ -1178,7 +1178,7 @@ a {
 
 .meeting-steps {
   display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-columns: minmax(0, 1fr);
   gap: 10px;
 }
 
@@ -1697,7 +1697,6 @@ svg {
     justify-content: center;
   }
 
-  .meeting-steps,
   .resonance-grid {
     grid-template-columns: 1fr;
   }
