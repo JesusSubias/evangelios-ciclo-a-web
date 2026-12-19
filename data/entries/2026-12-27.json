@@ -1,0 +1,229 @@
+{
+  "id": "2026-12-27",
+  "contentSchema": "integrated-gospel-v2",
+  "readings": [
+    {
+      "ref": "Lc 2, 22-40",
+      "context": "Forma larga"
+    }
+  ],
+  "pastoral": "La viñeta imagina los primeros pasos de Jesús: María y José le tienden los brazos y, cuando se pone en marcha, él les llama para que le sigan. La canción vuelve al templo: Simeón sostiene al niño y recibe de él la paz. ¿Qué nos cuesta más, decir «cuenta conmigo» o decir «te necesito»?",
+  "meeting": {
+    "title": "¿Quién sostiene a quién?",
+    "subtitle": "Simeón sostiene al niño y recibe de él la paz",
+    "duration": "70 minutos",
+    "key": {
+      "title": "Aprender a dejarnos cuidar",
+      "text": "Simeón toma en brazos al niño que María y José llevan al templo. Mientras lo sostiene, encuentra la paz que llevaba tanto tiempo esperando.",
+      "quote": "«Y fui yo, fui yo quien descansó en ti».",
+      "steps": [
+        {
+          "title": "Presentar",
+          "text": "María y José llevan al niño al templo y allí oyen algo que no esperaban."
+        },
+        {
+          "title": "Recibir",
+          "text": "Simeón toma a Jesús en brazos y encuentra la paz que llevaba tanto tiempo esperando."
+        },
+        {
+          "title": "Asombrarse",
+          "text": "Los padres escuchan algo nuevo sobre su hijo: una promesa y una advertencia que no es fácil de recibir."
+        },
+        {
+          "title": "Anunciar",
+          "text": "Ana da gracias y habla del niño a quienes esperaban la liberación de Jerusalén."
+        },
+        {
+          "title": "Crecer",
+          "text": "En Nazaret, Jesús crece con su familia. La viñeta imagina a sus padres enseñando a caminar a quien terminará enseñándoles el camino."
+        }
+      ]
+    },
+    "resonancesEyebrow": "Cuatro resonancias bíblicas",
+    "resonancesTitle": "¿Quién sostiene a quién?",
+    "resonances": [
+      {
+        "ref": "Lc 2, 28-32",
+        "title": "La paz de Simeón",
+        "text": "Simeón sostiene al niño y habla de una salvación para todos los pueblos. ¿Qué cambia en la escena cuando oímos «todos»?",
+        "quote": ""
+      },
+      {
+        "ref": "Os 11, 3-4",
+        "title": "Dios acerca al niño a sus mejillas",
+        "text": "Leed despacio el gesto de alzar a un niño hasta la cara. Después volved a mirar la portada de la reunión.",
+        "quote": ""
+      },
+      {
+        "ref": "Sal 131 (130), 2",
+        "title": "El descanso en brazos de la madre",
+        "text": "Recordad, con la estrofa del hombro del padre, un gesto de cuidado que recibisteis un día y que ahora os sale casi sin pensar.",
+        "quote": ""
+      },
+      {
+        "ref": "Mt 26, 36-41",
+        "title": "Jesús pide compañía",
+        "text": "En Getsemaní, Jesús confía su tristeza a tres amigos y les pide que se queden con él. ¿Qué nos permite pedir Jesús al pedirlo él primero?",
+        "quote": ""
+      }
+    ],
+    "synthesis": "Simeón encuentra descanso en el niño que sostiene. Jesús, que aprende a caminar en Nazaret, pide a sus amigos que se queden con él cuando lo necesita.",
+    "question": "¿Qué me cuesta más decir: «cuenta conmigo» o «te necesito»?",
+    "agendaTitle": "Escuchar, recordar, iluminar, pedir compañía y dejarnos cuidar",
+    "agenda": [
+      {
+        "time": "00–08",
+        "title": "Escuchar",
+        "instruction": "Poned la canción sin explicar antes el título. Dejad un minuto de silencio y recoged dos o tres impresiones.",
+        "question": "¿Dónde se me ha detenido la mirada al ver a Simeón con el niño?"
+      },
+      {
+        "time": "08–20",
+        "title": "Recordar",
+        "instruction": "Volved a la estrofa del hombro del padre. Dejad dos minutos para recordar un gesto concreto de cuidado. Compartidlo en parejas si os apetece.",
+        "question": "¿Qué le da el hijo al padre al quedarse tan quieto?"
+      },
+      {
+        "time": "20–38",
+        "title": "Iluminar",
+        "instruction": "Leed Lc 2, 22-40 y dejad un momento de silencio. Cada pareja toma otro pasaje y busca un verso al que esa escena dé un sentido nuevo. Poned en común el pasaje y el verso.",
+        "question": "¿Qué verso escucho ahora de otra manera?"
+      },
+      {
+        "time": "38–58",
+        "title": "Pedir compañía",
+        "instruction": "Ensayad una escena imaginaria: mañana te dan el resultado de una prueba; al despedirse un amigo le dices que estás bien y luego decides pedirle algo. Cambiad los papeles y hablad de cómo se siente pedir y escuchar.",
+        "question": "¿Qué podría pedir de forma concreta?"
+      },
+      {
+        "time": "58–70",
+        "title": "Dejarnos cuidar",
+        "instruction": "Escribid en silencio una petición que podríais hacer esta semana, pensando en las palabras, la persona y el momento. Terminad rezando juntos el estribillo, dirigido a Jesús.",
+        "question": "¿A quién podría pedirle que se quede un rato?"
+      }
+    ],
+    "criterion": "Se puede usar una historia inventada. Nadie está obligado a compartir una situación personal.",
+    "deckPublicPath": "assets/presentations/2026-12-27-quien-sostiene-a-quien-reunion.pptx"
+  },
+  "gospel": {
+    "summary": [
+      "María y José llevan a Jesús al templo. Simeón lo toma en brazos y da gracias: puede irse en paz porque ha visto la salvación. Sus padres se asombran. Ana da gracias y habla del niño a quienes esperan la liberación de Jerusalén. De vuelta en Nazaret, Jesús crece con su familia.",
+      "La viñeta imagina los primeros pasos de Jesús: María y José le tienden los brazos y, cuando se pone en marcha, él les llama para que le sigan. La canción vuelve al templo: Simeón sostiene al niño y recibe de él la paz. ¿Qué nos cuesta más, decir «cuenta conmigo» o decir «te necesito»?"
+    ],
+    "ceeLinks": [
+      {
+        "ref": "Lc 2, 22-40",
+        "context": "Forma larga",
+        "url": "https://www.conferenciaepiscopal.es/liturgia/bfamilia.pdf#page=3"
+      }
+    ]
+  },
+  "song": {
+    "title": "¿Quién sostiene a quién?",
+    "lyrics": [
+      {
+        "lines": [
+          "Dos tórtolas lleva José,",
+          "María lleva al pequeño.",
+          "Simeón lleva una vida",
+          "esperando este momento.",
+          "Se lo ponen en los brazos",
+          "y le tiembla hasta la voz.",
+          "«Ya puedo marcharme en paz,",
+          "he visto a mi Salvador»."
+        ]
+      },
+      {
+        "lines": [
+          "¿Quién sostiene a quién?",
+          "Dime, ¿quién sostiene a quién?",
+          "Yo te tengo entre mis brazos",
+          "y tú me tienes en pie.",
+          "Te abracé para que tú",
+          "descansaras en mí.",
+          "Y fui yo, fui yo",
+          "quien descansó en ti."
+        ]
+      },
+      {
+        "lines": [
+          "En el hombro de mi padre",
+          "hay un pequeño rincón",
+          "donde cabíamos juntos",
+          "todos mis miedos y yo.",
+          "Hoy ha buscado en mi hombro",
+          "un sitio para los suyos.",
+          "Y me he quedado muy quieto,",
+          "como él hacía conmigo."
+        ]
+      },
+      {
+        "lines": [
+          "¿Quién sostiene a quién?",
+          "Dime, ¿quién sostiene a quién?",
+          "Yo te tengo entre mis brazos",
+          "y tú me tienes en pie.",
+          "Te abracé para que tú",
+          "descansaras en mí.",
+          "Y fui yo, fui yo",
+          "quien descansó en ti."
+        ]
+      },
+      {
+        "lines": [
+          "Qué fácil me sale a mí",
+          "decirte «cuenta conmigo».",
+          "Y qué nudo en la garganta",
+          "al decir «te necesito».",
+          "Hoy te he dicho «estoy bien»,",
+          "y cuando ya te marchabas,",
+          "te he cogido de la mano.",
+          "«¿Te puedes quedar un rato?»."
+        ]
+      },
+      {
+        "lines": [
+          "Y te imagino, Jesús,",
+          "en tu casa en Nazaret,",
+          "de los brazos de María",
+          "a los brazos de José.",
+          "Tú, que eres el Camino,",
+          "aprendiendo a caminar.",
+          "Y yo, mirándote a ti,",
+          "aprendiendo a dejarme cuidar."
+        ]
+      },
+      {
+        "lines": [
+          "¿Quién sostiene a quién?",
+          "Dime, ¿quién sostiene a quién?",
+          "Yo te tengo entre mis brazos",
+          "y tú me tienes en pie.",
+          "Te abracé para que tú",
+          "descansaras en mí.",
+          "Y fui yo, fui yo",
+          "quien descansó en ti."
+        ]
+      },
+      {
+        "lines": [
+          "¿Quién sostiene a quién?",
+          "Dime, ¿quién sostiene a quién?",
+          "Yo te tengo entre mis brazos",
+          "y tú me tienes en pie.",
+          "Te abracé para que tú",
+          "descansaras en mí.",
+          "Y fui yo, fui yo",
+          "quien descansó en ti."
+        ]
+      },
+      {
+        "lines": [
+          "Y fui yo…",
+          "quien descansó en ti."
+        ]
+      }
+    ],
+    "chordsPdfPublicPath": null
+  }
+}

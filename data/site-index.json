@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T12:16:52.516658+00:00",
-  "cutoff": "2026-12-20",
+  "generatedAt": "2026-12-19T07:09:08.760Z",
+  "cutoff": "2026-12-27",
   "title": "Evangelios del domingo",
   "bibleContent": {
     "kind": "summary",
@@ -1713,10 +1713,35 @@
         "title": "Cuando el ángel se marcha",
         "audioPublicPath": "assets/audio/Cuando el ángel se marcha.mp3"
       }
+    },
+    {
+      "id": "2026-12-27",
+      "index": 57,
+      "isoDate": "2026-12-27",
+      "dateLabel": "27 de diciembre de 2026",
+      "denomination": "Sagrada Familia de Jesús, María y José",
+      "fullTitle": "Domingo 27 de diciembre de 2026 - Sagrada Familia de Jesús, María y José - Ciclo B",
+      "cycle": "B",
+      "cycleYear": "2026-2027",
+      "season": "Navidad",
+      "refs": "Lc 2, 22-40",
+      "image": {
+        "publicPath": "assets/images/editorial/2026-12-27-aprendiendo-a-caminar.webp",
+        "variant": "editorial",
+        "fit": "contain",
+        "textTranscript": "«¡Ven! ¡Ven!». «¡Venid!».",
+        "alt": "María y José tienden los brazos a Jesús; en el segundo cuadro se miran sorprendidos mientras él se aleja y los llama."
+      },
+      "meetingAvailable": true,
+      "payloadPath": "data/entries/2026-12-27.json",
+      "song": {
+        "title": "¿Quién sostiene a quién?",
+        "audioPublicPath": "assets/audio/2026-12-27-quien-sostiene-a-quien.mp3"
+      }
     }
   ],
   "dataArchitecture": {
     "strategy": "index-plus-entry-payloads",
-    "entryPayloadCount": 56
+    "entryPayloadCount": 57
   }
 }
