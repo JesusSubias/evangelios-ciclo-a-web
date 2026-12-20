@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T07:09:08.760Z",
+  "generatedAt": "2026-12-20T21:41:47.544Z",
   "cutoff": "2026-12-27",
   "title": "Evangelios del domingo",
   "bibleContent": {
@@ -12,12 +12,12 @@
     "audioPolicy": "mp3/m4a/mp4/opus publicados; WAV reservado como master opcional"
   },
   "summary": {
-    "cycleEntries": 56,
-    "songRecords": 61,
-    "cycleAudioFound": 56,
+    "cycleEntries": 57,
+    "songRecords": 62,
+    "cycleAudioFound": 57,
     "cycleAudioMissing": 0,
-    "imagesFound": 56,
-    "editorialImagesFound": 56,
+    "imagesFound": 57,
+    "editorialImagesFound": 57,
     "chordPdfsFound": 0
   },
   "missing": {
@@ -510,6 +510,14 @@
       "targetDate": "2026-12-20",
       "includedInCycle": true,
       "audioPublicPath": "assets/audio/Cuando el ángel se marcha.mp3",
+      "chordsPdfPublicPath": null
+    },
+    {
+      "index": 62,
+      "title": "¿Quién sostiene a quién?",
+      "targetDate": "2026-12-27",
+      "includedInCycle": true,
+      "audioPublicPath": "assets/audio/2026-12-27-quien-sostiene-a-quien.mp3",
       "chordsPdfPublicPath": null
     }
   ],
