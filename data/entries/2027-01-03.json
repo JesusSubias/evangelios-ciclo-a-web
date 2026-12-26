@@ -1,0 +1,201 @@
+{
+  "id": "2027-01-03",
+  "contentSchema": "integrated-gospel-v2",
+  "readings": [
+    {
+      "ref": "Jn 1, 1-18",
+      "context": "Evangelio"
+    }
+  ],
+  "pastoral": "La viñeta imagina a José anotando todo lo que comunica Jesús, aunque todavía no habla. La canción contempla la nana de María y nos invita a prestar nuestra voz a quien le falten las palabras para orar.",
+  "meeting": {
+    "title": "A una voz",
+    "subtitle": "De la nana de María a la oración por el hermano",
+    "duration": "70 minutos",
+    "key": {
+      "title": "Cuando me faltan las palabras, ¿dejo que otro rece por mí?",
+      "text": "La nana de María nos lleva a contemplar al Niño por quien se hizo todo, también la voz con la que le canta.",
+      "quote": "«Y el Verbo se hizo carne y habitó entre nosotros» (Jn 1, 14).",
+      "steps": [
+        {
+          "title": "Contemplar",
+          "text": "En Belén tu madre canta para que puedas dormir. ¿Qué me dice Dios en este niño dormido?"
+        },
+        {
+          "title": "Agradecer",
+          "text": "Esa voz con que te canta la ha recibido de ti. ¿De quién aprendí mis primeras oraciones?"
+        },
+        {
+          "title": "Escuchar",
+          "text": "Y entre todas reconoces la que tiembla de dolor. ¿Qué voz me cuesta oír cuando cantamos juntos?"
+        },
+        {
+          "title": "Prestar la voz",
+          "text": "Que la voz que tú me diste se la pueda yo prestar. ¿Por quién quiero rezar hoy, aquí, con vosotros?"
+        },
+        {
+          "title": "Encarnar",
+          "text": "Que se haga carne en nosotros lo que acabamos de cantar. ¿Cómo acompañaré a quien me ha pedido que rece?"
+        }
+      ]
+    },
+    "resonancesEyebrow": "Cuatro resonancias bíblicas",
+    "resonancesTitle": "¿Cómo resuena el prólogo de Juan en los versos de la canción?",
+    "resonances": [
+      {
+        "ref": "Gn 1, 1-5",
+        "title": "La primera luz",
+        "quote": "Exista la luz.",
+        "text": "Dios habla y nace la luz. María canta y se duerme el Niño por quien se hizo todo."
+      },
+      {
+        "ref": "Eclo 24, 8-12",
+        "title": "La tienda de Dios",
+        "quote": "Pon tu tienda en Jacob.",
+        "text": "La Sabiduría planta su tienda en Israel. Juan nos cuenta cómo el Verbo se hizo carne y habitó entre nosotros."
+      },
+      {
+        "ref": "Éx 4, 10-16",
+        "title": "La voz de un hermano",
+        "quote": "Él hablará por ti al pueblo.",
+        "text": "A Moisés le cuesta hablar. Dios le ofrece la voz de su hermano Aarón. ¿Quién me ha prestado la suya?"
+      },
+      {
+        "ref": "Gál 4, 4-7",
+        "title": "Hijos de Dios",
+        "quote": "¡Abba, Padre!",
+        "text": "Jesús aún no sabe decir «madre» y su Espíritu ya nos enseña a llamar «Padre» a Dios."
+      }
+    ],
+    "synthesis": "Dios nos ha dado una voz. Podemos prestársela a un hermano cuando le cueste rezar.",
+    "question": "¿Qué me cuesta más, ofrecerme a rezar por alguien o pedirle que rece por mí?",
+    "agendaTitle": "Escuchar, recordar, iluminar, prestar la voz y encarnar",
+    "agenda": [
+      {
+        "time": "00–08",
+        "title": "Escuchar",
+        "instruction": "Escuchad la canción y dejad un minuto de silencio. Repetid en voz alta el verso que os haya tocado.",
+        "question": "¿Qué verso me gustaría volver a escuchar?"
+      },
+      {
+        "time": "08–20",
+        "title": "Recordar",
+        "instruction": "Recordad a alguien que rezó con vosotros. Compartid una palabra o un gesto de aquel momento.",
+        "question": "¿Qué voz vuelve a mí cuando empiezo a rezar?"
+      },
+      {
+        "time": "20–38",
+        "title": "Iluminar",
+        "instruction": "Leed Jn 1, 1–18. Volved despacio a los versículos 12–14. Unid cada pasaje con un verso de la canción.",
+        "question": "¿Quiénes han nacido de Dios, según Juan?"
+      },
+      {
+        "time": "38–58",
+        "title": "Prestar la voz",
+        "instruction": "Por parejas, compartid una intención o guardad silencio. Rezad el uno por el otro en una frase sencilla.",
+        "question": "¿Qué quieres que le pida a Dios por ti?"
+      },
+      {
+        "time": "58–70",
+        "title": "Encarnar",
+        "instruction": "Elegid un gesto de compañía y concretad cuándo hacerlo. Terminad rezando juntos la última frase de la canción.",
+        "question": "¿Cómo voy a estar a tu lado esta semana?"
+      }
+    ],
+    "criterion": "Basta con decir «Hoy, reza tú por mí». Cada uno decide qué quiere compartir. Lo que se diga en pareja queda entre los dos.",
+    "deckPublicPath": "assets/presentations/2027-01-03-para-no-saber-hablar-reunion.pptx"
+  },
+  "gospel": {
+    "summary": [
+      "Juan presenta a Jesús como la Palabra que estaba junto a Dios desde el principio. Por ella se hizo todo. Es la luz que ilumina a los seres humanos, y a cuantos la reciben les da poder para ser hijos de Dios. La Palabra se hizo carne y habitó entre nosotros.",
+      "La viñeta imagina a José anotando todo lo que comunica Jesús, aunque todavía no habla. La canción contempla la nana de María y nos invita a prestar nuestra voz a quien le falten las palabras para orar."
+    ],
+    "ceeLinks": [
+      {
+        "ref": "Jn 1, 1-18",
+        "context": "Evangelio",
+        "url": "https://www.conferenciaepiscopal.es/biblia/juan/"
+      }
+    ]
+  },
+  "song": {
+    "title": "Para no saber hablar",
+    "lyrics": [
+      {
+        "lines": [
+          "Antes de la luz primera,",
+          "antes de que hubiera voz,",
+          "ya vivías junto al Padre,",
+          "Palabra eterna de Dios.",
+          "En Belén tu madre canta",
+          "para que puedas dormir.",
+          "Esa voz con que te canta",
+          "la ha recibido de ti."
+        ]
+      },
+      {
+        "lines": [
+          "¡Qué bien te explicas, Dios mío,",
+          "para no saber hablar!",
+          "Tú, que encendiste las estrellas,",
+          "dormido en un portal.",
+          "Para decirme «estoy contigo»,",
+          "has venido a estar conmigo.",
+          "¡Qué bien te explicas, Dios mío,",
+          "para no saber hablar!"
+        ]
+      },
+      {
+        "lines": [
+          "Hoy también, como María,",
+          "te cantamos a una voz,",
+          "y entre todas reconoces",
+          "la que tiembla de dolor.",
+          "Si a mi hermano le faltaran",
+          "las palabras para orar,",
+          "que la voz que tú me diste",
+          "se la pueda yo prestar."
+        ]
+      },
+      {
+        "lines": [
+          "¡Qué bien te explicas, Dios mío,",
+          "para no saber hablar!",
+          "Tú, que encendiste las estrellas,",
+          "dormido en un portal.",
+          "Para decirme «estoy contigo»,",
+          "has venido a estar conmigo.",
+          "¡Qué bien te explicas, Dios mío,",
+          "para no saber hablar!"
+        ]
+      },
+      {
+        "lines": [
+          "Aún no has dicho «madre»",
+          "y ya podemos, Jesús,",
+          "decirle «Padre» a Dios",
+          "igual que tú."
+        ]
+      },
+      {
+        "lines": [
+          "¡Qué bien te explicas, Dios mío,",
+          "para no saber hablar!",
+          "Tú, que encendiste las estrellas,",
+          "dormido en un portal.",
+          "Para decirme «estoy contigo»,",
+          "has venido a estar conmigo.",
+          "¡Qué bien te explicas, Dios mío,",
+          "para no saber hablar!"
+        ]
+      },
+      {
+        "lines": [
+          "Que se haga carne en nosotros",
+          "lo que acabamos de cantar."
+        ]
+      }
+    ],
+    "chordsPdfPublicPath": null
+  }
+}

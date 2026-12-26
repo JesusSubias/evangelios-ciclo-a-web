@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-20T21:41:47.544Z",
-  "cutoff": "2026-12-27",
+  "generatedAt": "2026-12-26T08:06:00.000Z",
+  "cutoff": "2027-01-03",
   "title": "Evangelios del domingo",
   "bibleContent": {
     "kind": "summary",
@@ -12,12 +12,12 @@
     "audioPolicy": "mp3/m4a/mp4/opus publicados; WAV reservado como master opcional"
   },
   "summary": {
-    "cycleEntries": 57,
-    "songRecords": 62,
-    "cycleAudioFound": 57,
+    "cycleEntries": 58,
+    "songRecords": 63,
+    "cycleAudioFound": 58,
     "cycleAudioMissing": 0,
-    "imagesFound": 57,
-    "editorialImagesFound": 57,
+    "imagesFound": 58,
+    "editorialImagesFound": 58,
     "chordPdfsFound": 0
   },
   "missing": {
@@ -518,6 +518,14 @@
       "targetDate": "2026-12-27",
       "includedInCycle": true,
       "audioPublicPath": "assets/audio/2026-12-27-quien-sostiene-a-quien.mp3",
+      "chordsPdfPublicPath": null
+    },
+    {
+      "index": 63,
+      "title": "Para no saber hablar",
+      "targetDate": "2027-01-03",
+      "includedInCycle": true,
+      "audioPublicPath": "assets/audio/2027-01-03-para-no-saber-hablar.mp3",
       "chordsPdfPublicPath": null
     }
   ],
@@ -1746,10 +1754,35 @@
         "title": "¿Quién sostiene a quién?",
         "audioPublicPath": "assets/audio/2026-12-27-quien-sostiene-a-quien.mp3"
       }
+    },
+    {
+      "id": "2027-01-03",
+      "index": 58,
+      "isoDate": "2027-01-03",
+      "dateLabel": "3 de enero de 2027",
+      "denomination": "II Domingo después de Navidad",
+      "fullTitle": "Domingo 3 de enero de 2027 - II Domingo después de Navidad - Ciclo B",
+      "cycle": "B",
+      "cycleYear": "2026-2027",
+      "season": "Navidad",
+      "refs": "Jn 1, 1-18",
+      "image": {
+        "publicPath": "assets/images/editorial/2027-01-03-para-no-saber-hablar.png",
+        "variant": "editorial",
+        "fit": "contain",
+        "textTranscript": "«¡Pero si todavía no habla!». «Y esto es solo el resumen».",
+        "alt": "Un pastor señala al Niño dormido; María sonríe y José escribe en un larguísimo pergamino."
+      },
+      "meetingAvailable": true,
+      "payloadPath": "data/entries/2027-01-03.json",
+      "song": {
+        "title": "Para no saber hablar",
+        "audioPublicPath": "assets/audio/2027-01-03-para-no-saber-hablar.mp3"
+      }
     }
   ],
   "dataArchitecture": {
     "strategy": "index-plus-entry-payloads",
-    "entryPayloadCount": 57
+    "entryPayloadCount": 58
   }
 }
