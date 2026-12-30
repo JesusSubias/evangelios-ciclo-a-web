@@ -61,7 +61,7 @@ const seasonColors = {
 };
 
 const app = document.querySelector("#app");
-const DATA_VERSION = "20261230-juego-v99";
+const DATA_VERSION = "20261230-ingles-v100";
 // Activate only after verifying ownership, a private dashboard and aggregate-only storage.
 const GOATCOUNTER_ENDPOINT = "https://evangelios-ciclo-a.goatcounter.com/count";
 const ENTRY_CONTENT_SCHEMA = "integrated-gospel-v2";
@@ -497,8 +497,13 @@ function ensureShell() {
         <summary>Material extra ${ICONS.chevron}</summary>
         <nav class="extras-panel" aria-label="Material extra">
           <a href="material-extra/que-evangelio-suena/" data-game-link>
-            <span class="extras-note">${ICONS.music}</span>
+            <span class="extras-note"><svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 13v-2a9 9 0 0 1 18 0v2M3 13v3a3 3 0 0 0 3 3h1.5v-8H6a3 3 0 0 0-3 3m18-1v3a3 3 0 0 1-3 3h-1.5v-8H18a3 3 0 0 1 3 3"/></svg></span>
             <span><strong>¿Qué Evangelio suena?</strong><small>Jugar con 5 o 10 canciones</small></span>
+            ${ICONS.chevron}
+          </a>
+          <a href="material-extra/canciones-en-ingles/" data-english-link>
+            <span class="extras-note">${ICONS.music}</span>
+            <span><strong>Canciones en inglés</strong><small>Escuchar y seguir la letra</small></span>
             ${ICONS.chevron}
           </a>
         </nav>
@@ -588,6 +593,7 @@ function render(options = {}) {
   if (entryChanged) {
     extras.open = false;
     extras.querySelector("[data-game-link]").hash = entry.id;
+    extras.querySelector("[data-english-link]").search = "?desde=" + encodeURIComponent(entry.id);
   }
   const audioPreferences = entryChanged ? captureAudioPreferences() : null;
   app.dataset.entryId = entry.id;
@@ -1309,8 +1315,8 @@ function bindEvents() {
       extras.querySelector("summary").focus();
     }
   });
-  extras.querySelector("[data-game-link]").addEventListener("click", () => {
-    extras.open = false;
+  extras.addEventListener("click", event => {
+    if (event.target.closest("a")) extras.open = false;
   });
   app.addEventListener("change", event => {
     if (event.target.id !== "cycle-select") return;

@@ -1794,6 +1794,8 @@ svg {
   color: white;
   border-radius: 50%;
 }
+.extras-panel a + a { margin-top: 3px; }
+.extras-panel [data-english-link] .extras-note { background: var(--teal); }
 .extras-panel strong { font: bold 1.12rem/1.2 var(--serif); }
 .extras-panel small { display: block; margin-top: 4px; color: var(--muted); font-size: .86rem; }
 .extras-panel a > svg { color: var(--teal); }
