@@ -1,6 +1,11 @@
 'use strict';
 const $ = id => document.getElementById(id);
 const art={
+  calendar:'<rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4M17 3v4M3 10h18M9 15l2 2 4-4"/>',
+  link:'<path d="M10 13a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-2 2M14 11a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l2-2"/>',
+  copy:'<rect x="8" y="8" width="13" height="13" rx="2"/><path d="M4 16H3V5a2 2 0 0 1 2-2h11v1"/>',
+  share:'<circle cx="6" cy="12" r="3"/><circle cx="18" cy="5" r="3"/><circle cx="18" cy="19" r="3"/><path d="M9 10.5l6-4M9 13.5l6 4"/>',
+  back:'<path d="M20 12H4M11 5l-7 7 7 7"/>',
   group:'<circle cx="9" cy="8" r="3.5"/><path d="M2 20v-1a6 5 0 0 1 6-5h2a6 5 0 0 1 6 5v1m-1-16a4 4 0 0 1 0 8m3 2c3 1 4 3 4 6"/>',
   qr:'<path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h3v3h4m-7 0v4h3m4 0v-.3M21 14v.1M6.5 6.5v.1m11-.1v.1m-11 11v.1"/>',
   music:'<path d="M9 18V5l12-2v13M9 9l12-2"/><ellipse cx="6" cy="18" rx="3" ry="2.6"/><ellipse cx="18" cy="16" rx="3" ry="2.6"/>',
@@ -167,6 +172,7 @@ try {
   if(Array.isArray(saved))previous=saved.slice(0,10);
 }catch{}
 function pickLength(){
+  Reto.clear();$('liveNotice').hidden=true;
   stop();
   phase='menu';round=null;deck=[];answers=[];choices=[];idx=0;
   document.body.dataset.state='menu';
@@ -175,14 +181,14 @@ function pickLength(){
   $('subtitle').textContent='Escucha una canción y descubre el Evangelio que hay detrás.';
   const pictures=[35,20,36].map((id,i)=>'<img src="img/fichas/'+id+'.webp" alt="" class="print p'+i+'">').join('');
   setStage('<section class="setup"><div class="artwork" aria-hidden="true">'+pictures+'</div>'+
-    '<div class="modes" role="group" aria-label="Modo de juego"><button id="soloMode" aria-pressed="true">'+icon('ear')+'Individual</button><button id="groupMode" aria-pressed="false">'+icon('group')+'En grupo</button></div>'+
+    '<div class="modes" role="group" aria-label="Modo de juego"><button id="soloMode" aria-pressed="true">'+icon('ear')+'Individual</button><button id="groupMode" aria-pressed="false">'+icon('group')+'En grupo</button><button id="weekMode" aria-pressed="false">'+icon('calendar')+'Reto semanal</button></div>'+
     '<div id="soloPane"><h2 id="lengthTitle" tabindex="-1">¿Cuántas canciones?</h2>'+
     '<p>Cada partida se sortea entre las '+rondas.length+' canciones de la web.</p>'+
     '<div class="lengths">'+[5,10].map(n=>'<button data-count="'+n+'" aria-label="Jugar con '+n+' canciones"><span>'+n+'</span> canciones'+icon('play')+'</button>').join('')+'</div>'+
-    '<p class="rules">Cuatro opciones por canción · Sin límite de tiempo</p></div><div id="groupPane" hidden></div></section>');
+    '<p class="rules">Cuatro opciones por canción · Sin límite de tiempo</p></div><div id="groupPane" hidden></div><div id="weekPane" hidden></div></section>');
   stage.querySelectorAll('[data-count]').forEach(b=>b.onclick=()=>start(Number(b.dataset.count)));
   if(version)focus($('lengthTitle'));
-  $('status').textContent='Elige una partida de cinco o diez canciones.';
+  $('status').textContent='Elige Individual, En grupo o Reto semanal.';
 }
 function start(count){
   deck=drawSongs(rondas,count,previous);
@@ -195,7 +201,7 @@ function start(count){
 function showRound(){
   phase='guess';round=deck[idx];
   document.body.dataset.state='guess';
-  $('subtitle').textContent='Escucha el fragmento. ¿Qué pasaje sugiere la letra?';
+  $('subtitle').textContent=Reto.active?'Reto semanal · '+Reto.active.label:'Escucha el fragmento. ¿Qué pasaje sugiere la letra?';
   prepareAudio();
   const options=optionCards();
   setStage('<h2 class="sr">¿Qué pasaje sugiere la letra?</h2><div class="options">'+options+'</div>'+roundTools());
@@ -223,6 +229,7 @@ function choose(opt){
     showNotice('Escucha el fragmento o abre la letra antes de responder.');
     focus($('play'));return;
   }
+  if(!Reto.select(opt))return;
   stop();
   if(audio.readyState>0){audio.currentTime=0;setPlay();}
   answers.push(opt);metrics();
@@ -292,7 +299,7 @@ function reveal(review,group=null){
   };
   setPlay();
   $('lyrics').onclick=showLyrics;
-  $('next').onclick=group?group.advance:()=>{stop();if(review || idx===deck.length-1)summary();else{idx++;showRound();}};
+  $('next').onclick=group?group.advance:()=>{stop();if(review || idx===deck.length-1)summary();else if(Reto.advance()){idx++;showRound();}};
   if(group && !group.next)$('next').hidden=true;
   $('status').textContent=verdict+' '+round.name+'. '+name+'. '+ref;
 }
@@ -310,6 +317,7 @@ function summary(){
     idx=Number(b.dataset.review);round=deck[idx];phase='review';prepareAudio();reveal(true);
   });
   $('again').onclick=pickLength;
+  if(Reto.active)Reto.result();
   focus($('total'));$('status').textContent='Partida terminada. '+progress+'.';
 }
 function dialog(kind,title,html,button='Entendido'){
@@ -322,8 +330,9 @@ function showLyrics(){
   heard=true;showNotice();
   dialog('lyrics','Letra del fragmento','<p class="verse">'+round.lyrics+'</p>','Volver');
 }
+$('weekBack').onclick=Reto.leave;
 $('info').onclick=()=>dialog('help','Cómo jugar',
-  '<ol><li>Elige 5 o 10 canciones. En cada partida se sortean canciones y se mezclan las respuestas.</li><li>Escucha cada fragmento o lee su letra. Puedes repetirlo y moverte por la onda de sonido.</li>'+
+  '<p><strong>Reto semanal.</strong> Cada lunes a las 00:00 (hora de Madrid) se eligen tres canciones de domingos anteriores. Todos reciben las mismas opciones. Se conserva tu primera respuesta a cada pregunta en este navegador. Puedes interrumpir el reto, repasar las soluciones y compartir tu resultado sin desvelarlas.</p><ol><li>En Individual, elige 5 o 10 canciones. En cada partida se sortean canciones y se mezclan las respuestas.</li><li>Escucha cada fragmento o lee su letra. Puedes repetirlo y moverte por la onda de sonido.</li>'+
   '<li>Elige el pasaje que mejor explica la letra. A veces la canción recrea una escena de otro Evangelio que complementa la lectura del domingo. Cada acierto suma un punto y pedir una pista es gratis.</li>'+
   '<li>Después puedes volver a escuchar el verso y comparar los cuatro relatos. Pulsa en las citas para leer el texto bíblico.</li><li>En «Vuelve al texto» hay una pregunta sin puntos. Piensa tu respuesta antes de descubrirla. Al final encontrarás una pregunta para conversar.</li></ol><p>En grupo, una persona crea la sala y reproduce la música. Las demás entran con el QR o el código y responden desde su móvil, individualmente o por equipos. Quien dirige desvela la respuesta y decide cuándo pasar a la siguiente canción. Sin límite de tiempo ni puntos por rapidez.</p>');
 $('reset').onclick=()=>{
