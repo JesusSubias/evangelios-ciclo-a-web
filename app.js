@@ -61,7 +61,7 @@ const seasonColors = {
 };
 
 const app = document.querySelector("#app");
-const DATA_VERSION = "20261230-ingles-v100";
+const DATA_VERSION = "20261230-grupo-v101";
 // Activate only after verifying ownership, a private dashboard and aggregate-only storage.
 const GOATCOUNTER_ENDPOINT = "https://evangelios-ciclo-a.goatcounter.com/count";
 const ENTRY_CONTENT_SCHEMA = "integrated-gospel-v2";
@@ -498,7 +498,12 @@ function ensureShell() {
         <nav class="extras-panel" aria-label="Material extra">
           <a href="material-extra/que-evangelio-suena/" data-game-link>
             <span class="extras-note"><svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 13v-2a9 9 0 0 1 18 0v2M3 13v3a3 3 0 0 0 3 3h1.5v-8H6a3 3 0 0 0-3 3m18-1v3a3 3 0 0 1-3 3h-1.5v-8H18a3 3 0 0 1 3 3"/></svg></span>
-            <span><strong>¿Qué Evangelio suena?</strong><small>Jugar con 5 o 10 canciones</small></span>
+            <span><strong>¿Qué Evangelio suena?</strong><small>Individual · 5 o 10 canciones</small></span>
+            ${ICONS.chevron}
+          </a>
+          <a href="https://evgl-en-grupo.jesus-subias.chatgpt.site/" data-group-link>
+            <span class="extras-note"><svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h3v3h4m-7 0v4h3m4 0v-.3M21 14v.1M6.5 6.5v.1m11-.1v.1m-11 11v.1"/></svg></span>
+            <span><strong>Partida en grupo</strong><small>Crear sala o unirse con QR</small></span>
             ${ICONS.chevron}
           </a>
           <a href="material-extra/canciones-en-ingles/" data-english-link>
@@ -593,6 +598,7 @@ function render(options = {}) {
   if (entryChanged) {
     extras.open = false;
     extras.querySelector("[data-game-link]").hash = entry.id;
+    extras.querySelector("[data-group-link]").hash = entry.id;
     extras.querySelector("[data-english-link]").search = "?desde=" + encodeURIComponent(entry.id);
   }
   const audioPreferences = entryChanged ? captureAudioPreferences() : null;
