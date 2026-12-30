@@ -412,10 +412,17 @@
     if(location.hash===roomHash(room?.host,room?.code))return;
     if(!rondas.length)return;
     if(/^#(sala|dirigir)=/i.test(location.hash))restore();
-    else if(!room && phase==='menu')mode(location.hash==='#grupo');
+    else if(!room && (phase==='menu'||phase==='multi')){
+      // Una invitación y el menú pueden abrirse en la misma pestaña sin recargar.
+      if(phase==='multi'){reset();pickLength()}
+      mode(groupLink());
+    }
   });
+  function groupLink(){
+    return location.hash==='#grupo'||new URLSearchParams(location.search).get('grupo')==='1';
+  }
   function onCatalogueReady(){
-    if(location.hash==='#grupo'||new URLSearchParams(location.search).get('grupo')==='1')mode(true);
+    if(groupLink())mode(true);
     restore();
   }
   if(rondas.length)onCatalogueReady();
