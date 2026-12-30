@@ -1,6 +1,8 @@
 'use strict';
 const $ = id => document.getElementById(id);
 const art={
+  group:'<circle cx="9" cy="8" r="3.5"/><path d="M2 20v-1a6 5 0 0 1 6-5h2a6 5 0 0 1 6 5v1m-1-16a4 4 0 0 1 0 8m3 2c3 1 4 3 4 6"/>',
+  qr:'<path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h3v3h4m-7 0v4h3m4 0v-.3M21 14v.1M6.5 6.5v.1m11-.1v.1m-11 11v.1"/>',
   music:'<path d="M9 18V5l12-2v13M9 9l12-2"/><ellipse cx="6" cy="18" rx="3" ry="2.6"/><ellipse cx="18" cy="16" rx="3" ry="2.6"/>',
   question:'<circle cx="12" cy="12" r="9.5"/><path d="M9 9a3 3 0 0 1 6 0c0 2.2-3 2.7-3 4.7M12 17v.2"/>',
   replay:'<path d="M3.3 5.3v5.3h5.3M3.5 10.1a8.6 8.6 0 1 1 1.4 7.1"/>',
@@ -173,10 +175,11 @@ function pickLength(){
   $('subtitle').textContent='Escucha una canción y descubre el Evangelio que hay detrás.';
   const pictures=[35,20,36].map((id,i)=>'<img src="img/fichas/'+id+'.webp" alt="" class="print p'+i+'">').join('');
   setStage('<section class="setup"><div class="artwork" aria-hidden="true">'+pictures+'</div>'+
-    '<h2 id="lengthTitle" tabindex="-1">¿Cuántas canciones?</h2>'+
+    '<div class="modes" role="group" aria-label="Modo de juego"><button id="soloMode" aria-pressed="true">'+icon('ear')+'Individual</button><button id="groupMode" aria-pressed="false">'+icon('group')+'En grupo</button></div>'+
+    '<div id="soloPane"><h2 id="lengthTitle" tabindex="-1">¿Cuántas canciones?</h2>'+
     '<p>Cada partida se sortea entre las '+rondas.length+' canciones de la web.</p>'+
     '<div class="lengths">'+[5,10].map(n=>'<button data-count="'+n+'" aria-label="Jugar con '+n+' canciones"><span>'+n+'</span> canciones'+icon('play')+'</button>').join('')+'</div>'+
-    '<p class="rules">Cuatro opciones por canción · Sin límite de tiempo</p></section>');
+    '<p class="rules">Cuatro opciones por canción · Sin límite de tiempo</p></div><div id="groupPane" hidden></div></section>');
   stage.querySelectorAll('[data-count]').forEach(b=>b.onclick=()=>start(Number(b.dataset.count)));
   if(version)focus($('lengthTitle'));
   $('status').textContent='Elige una partida de cinco o diez canciones.';
@@ -194,17 +197,25 @@ function showRound(){
   document.body.dataset.state='guess';
   $('subtitle').textContent='Escucha el fragmento. ¿Qué pasaje sugiere la letra?';
   prepareAudio();
-  const options=choices[idx].map((opt,k)=>{
+  const options=optionCards();
+  setStage('<h2 class="sr">¿Qué pasaje sugiere la letra?</h2><div class="options">'+options+'</div>'+roundTools());
+  stage.querySelectorAll('[data-opt]').forEach(b=>b.onclick=()=>choose(Number(b.dataset.opt)));
+  bindTools();
+  $('status').textContent=$('round').textContent+'. Elige uno de los cuatro pasajes.';
+  if(version++) focus($('play'));
+}
+function optionCards(){
+  return choices[idx].map((opt,k)=>{
     const [label,ref]=round.options[opt];
     return '<button class="choice c'+k+'" data-opt="'+opt+'"><span class="letter">'+letters[k]+'</span><span class="choice-text"><strong>'+label+'</strong><span>'+ref+'</span></span>'+artFor(round,opt)+'</button>';
   }).join('');
-  setStage('<h2 class="sr">¿Qué pasaje sugiere la letra?</h2><div class="options">'+options+'</div>'+
-    '<div class="tools"><button id="lyrics" class="quiet">'+icon('words')+'Ver la letra</button><span class="divider"></span><button id="hint" class="quiet">'+icon('bulb')+'Dame una pista</button></div>');
-  stage.querySelectorAll('[data-opt]').forEach(b=>b.onclick=()=>choose(Number(b.dataset.opt)));
+}
+function roundTools(){
+  return '<div class="tools"><button id="lyrics" class="quiet">'+icon('words')+'Ver la letra</button><span class="divider"></span><button id="hint" class="quiet">'+icon('bulb')+'Dame una pista</button></div>';
+}
+function bindTools(){
   $('lyrics').onclick=showLyrics;
-  $('hint').onclick=()=>{dialog('hint','Una pista','<p>'+round.hint+'</p>');};
-  $('status').textContent=$('round').textContent+'. Elige uno de los cuatro pasajes.';
-  if(version++) focus($('play'));
+  $('hint').onclick=()=>dialog('hint','Una pista','<p>'+round.hint+'</p>');
 }
 function choose(opt){
   if(phase!=='guess'||answers.length!==idx)return;
@@ -237,7 +248,7 @@ function compareOption(song,option,picked){
 }
 function comparisons(song,picked,order){
   const different=order.filter(opt=>opt!==picked && opt!==song.right);
-  const chosen=picked===song.right?'':compareOption(song,picked,true);
+  const chosen=picked==null || picked===song.right?'':compareOption(song,picked,true);
   const title=chosen?'Comparar con las otras dos opciones':'Comparar con los otros tres pasajes';
   return chosen+'<details class="other"><summary>'+title+'</summary>'+
     different.map(opt=>compareOption(song,opt,false)).join('')+'</details>';
@@ -251,29 +262,29 @@ function lesson(song){
     '<section class="inquiry"><h3>'+icon('book')+'Vuelve al texto</h3>'+
     '<p>'+song.question+' '+bibleLink(song.answerRef)+'</p>'+
     '<details class="other"><summary>Descubrir la respuesta</summary><p>'+song.answer+'</p></details></section>'+
-    '<section class="augustine"><h3>Con san Agustín</h3><p>'+ag.comment+'</p>'+
+    '<section class="augustine"><h3>Con San Agustín</h3><p>'+ag.comment+'</p>'+
     '<a class="citation" href="'+ag.url+'" target="_blank" rel="noopener noreferrer">'+ag.source+'</a></section>'+
     '<section class="share"><h3>Para compartir</h3><p>'+song.discussion+'</p></section>'+
     '</section>';
 }
-function reveal(review){
+function reveal(review,group=null){
   showNotice();
   phase=review?'review':'reveal';document.body.dataset.state='answer';
   const ok=correct(idx);
   const [name,ref]=round.options[round.right];
   $('subtitle').textContent=review?'Repaso de la partida':'¿Qué detalle de la letra nos lleva a este pasaje?';
-  const verdict=ok?'¡Has acertado!':'La respuesta era la '+letters[choices[idx].indexOf(round.right)];
+  const verdict=group?group.verdict:ok?'¡Has acertado!':'La respuesta era la '+letters[choices[idx].indexOf(round.right)];
   const why=comparisons(round,answers[idx],choices[idx]);
   const content='<article class="answer">'+
     '<div class="answerHead"><img src="img/evangelio.jpeg" alt="Portada del álbum Evangelio">'+
-    '<div><div class="verdict '+(ok?'good':'oops')+'">'+icon(ok?'check':'x')+verdict+'</div>'+
+    '<div><div class="verdict '+(group?.neutral?'neutral':ok?'good':'oops')+'">'+icon(group?.neutral?'book':ok?'check':'x')+verdict+'</div>'+
     '<h2 id="songTitle" tabindex="-1">'+round.name+'</h2>'+
     '<p class="passage">'+name+' <span>· '+ref+'</span></p></div></div>'+
     '<div class="meaning"><div class="keyline"><button class="cue" id="cue" aria-label="Escuchar desde esta frase">'+icon('play')+'</button>'+
     '<em>'+round.key+'</em></div><p>'+round.explanation+' '+bibleLink(round.verses)+'</p></div>'+
-    why+lesson(round)+
+    why+(group?.distribution||'')+lesson(round)+
     '<div class="answerLinks">'+links(round)+'</div></article>'+
-    '<div class="actions"><button id="lyrics" class="quiet">'+icon('words')+'Ver la letra</button><button class="primary" id="next">'+(review?'Volver al resultado':idx===deck.length-1?'Ver resultado':'Siguiente canción')+'</button></div>';
+    '<div class="actions"><button id="lyrics" class="quiet">'+icon('words')+'Ver la letra</button><button class="primary" id="next">'+(group?group.next:review?'Volver al resultado':idx===deck.length-1?'Ver resultado':'Siguiente canción')+'</button></div>';
   setStage(content);focus($('songTitle'));
   $('cue').onclick=()=>{
     if(fromCue && !audio.paused)stop();
@@ -281,7 +292,8 @@ function reveal(review){
   };
   setPlay();
   $('lyrics').onclick=showLyrics;
-  $('next').onclick=()=>{stop();if(review || idx===deck.length-1)summary();else{idx++;showRound();}};
+  $('next').onclick=group?group.advance:()=>{stop();if(review || idx===deck.length-1)summary();else{idx++;showRound();}};
+  if(group && !group.next)$('next').hidden=true;
   $('status').textContent=verdict+' '+round.name+'. '+name+'. '+ref;
 }
 function summary(){
@@ -313,7 +325,7 @@ function showLyrics(){
 $('info').onclick=()=>dialog('help','Cómo jugar',
   '<ol><li>Elige 5 o 10 canciones. En cada partida se sortean canciones y se mezclan las respuestas.</li><li>Escucha cada fragmento o lee su letra. Puedes repetirlo y moverte por la onda de sonido.</li>'+
   '<li>Elige el pasaje que mejor explica la letra. A veces la canción recrea una escena de otro Evangelio que complementa la lectura del domingo. Cada acierto suma un punto y pedir una pista es gratis.</li>'+
-  '<li>Después puedes volver a escuchar el verso y comparar los cuatro relatos. Pulsa en las citas para leer el texto bíblico.</li><li>En «Vuelve al texto» hay una pregunta sin puntos. Piensa tu respuesta antes de descubrirla. Al final encontrarás una pregunta para conversar.</li></ol><p>Sin límite de tiempo. Si jugáis juntos, poneos de acuerdo antes de pulsar.</p>');
+  '<li>Después puedes volver a escuchar el verso y comparar los cuatro relatos. Pulsa en las citas para leer el texto bíblico.</li><li>En «Vuelve al texto» hay una pregunta sin puntos. Piensa tu respuesta antes de descubrirla. Al final encontrarás una pregunta para conversar.</li></ol><p>En grupo, una persona crea la sala y reproduce la música. Las demás entran con el QR o el código y responden desde su móvil, individualmente o por equipos. Quien dirige desvela la respuesta y decide cuándo pasar a la siguiente canción. Sin límite de tiempo ni puntos por rapidez.</p>');
 $('reset').onclick=()=>{
   stop();
   dialog('restart','¿Empezamos de nuevo?','<p>Se borrará el marcador y podrás elegir una nueva partida de 5 o 10 canciones.</p><button class="quiet" id="cancel">Cancelar</button>','Reiniciar');
