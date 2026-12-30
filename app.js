@@ -61,7 +61,7 @@ const seasonColors = {
 };
 
 const app = document.querySelector("#app");
-const DATA_VERSION = "20261230-juego-v103";
+const DATA_VERSION = "20261230-reto-v104";
 // Activate only after verifying ownership, a private dashboard and aggregate-only storage.
 const GOATCOUNTER_ENDPOINT = "https://evangelios-ciclo-a.goatcounter.com/count";
 const ENTRY_CONTENT_SCHEMA = "integrated-gospel-v2";
@@ -498,7 +498,7 @@ function ensureShell() {
         <nav class="extras-panel" aria-label="Material extra">
           <a href="material-extra/que-evangelio-suena/" data-game-link>
             <span class="extras-note"><svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 13v-2a9 9 0 0 1 18 0v2M3 13v3a3 3 0 0 0 3 3h1.5v-8H6a3 3 0 0 0-3 3m18-1v3a3 3 0 0 1-3 3h-1.5v-8H18a3 3 0 0 1 3 3"/></svg></span>
-            <span><strong>¿Qué Evangelio suena?</strong><small>Individual o en grupo con QR</small></span>
+            <span><strong>¿Qué Evangelio suena?</strong><small>Individual · En grupo con QR · Reto semanal</small></span>
             ${ICONS.chevron}
           </a>
           <a href="material-extra/canciones-en-ingles/" data-english-link>

@@ -4,17 +4,19 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#fcf9f2">
-  <meta name="description" content="Escucha una canción y elige qué pasaje del Evangelio ha inspirado su letra. Juega en solitario o en grupo con un código QR y elige 5 o 10 canciones.">
+  <meta name="description" content="Escucha una canción y elige qué pasaje del Evangelio ha inspirado su letra. Juega en solitario o en grupo con un código QR o descubre las tres canciones del reto semanal.">
   <title>¿Qué Evangelio suena? · Evangelios del domingo</title>
   <link rel="icon" href="img/libro.svg">
   <link rel="preload" href="img/orilla.webp" as="image">
   <link rel="preload" href="letras/lectura.woff" as="font" type="font/woff" crossorigin>
   <link rel="stylesheet" href="estilo.css?v=5">
   <link rel="stylesheet" href="salas.css?v=2">
+  <link rel="stylesheet" href="reto.css?v=1">
   <script defer src="baraja.js?v=6"></script>
-  <script defer src="juego.js?v=9"></script>
+  <script defer src="reto.js?v=1"></script>
+  <script defer src="juego.js?v=10"></script>
   <script defer src="qr.js?v=1"></script>
-  <script defer src="salas.js?v=3"></script>
+  <script defer src="salas.js?v=4"></script>
 </head>
 <body data-state="menu">
   <header>
@@ -26,6 +28,7 @@
       <nav aria-label="Controles de la partida">
         <button id="info" class="quiet" aria-label="Cómo jugar" title="Cómo jugar"><i data-icon="question"></i><span>Cómo jugar</span></button>
         <span class="divider"></span>
+        <button hidden id="weekBack" class="quiet" aria-label="Volver al reto semanal" title="Volver al reto semanal"><i data-icon="back"></i><span>Volver al reto</span></button>
         <button hidden id="reset" class="quiet" aria-label="Reiniciar partida" title="Reiniciar partida"><i data-icon="replay"></i><span>Reiniciar</span></button>
       </nav>
     </div>

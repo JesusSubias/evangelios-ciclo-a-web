@@ -68,6 +68,7 @@
     pollTimer=setTimeout(()=>command('sync'),delay??(state?.state==='end'?3200:room.host?1050:1350));
   }
   function reset(){
+    Reto.clear();
     activeRequest++;
     pending=false;queued=false;inFlight=false;faults=0;
     clearTimeout(pollTimer);disconnect();stop();notice();
@@ -79,15 +80,17 @@
   }
   function exit(message=''){
     if(room?.code)remember(room.host?'host':'player',room.code,null);
-    reset();setHash(fromPage||"#grupo");pickLength();mode(true);
+    reset();setHash(fromPage||"#grupo");pickLength();mode('group');
     if(message)notice(message);
   }
-  function mode(group){
-    $('soloPane').hidden=group;
-    $('groupPane').hidden=!group;
-    $('soloMode').setAttribute('aria-pressed',String(!group));
-    $('groupMode').setAttribute('aria-pressed',String(group));
+  function mode(name){
+    for(const id of ['solo','group','week']){
+      $(id+'Pane').hidden=id!==name;
+      $(id+'Mode').setAttribute('aria-pressed',String(id===name));
+    }
     notice();
+    if(name==='week'){Reto.menu();return}
+    const group=name==='group';
     $('status').textContent=group?'En grupo. Crea una sala o únete con el código.':'Individual. Elige cinco o diez canciones.';
     if(group){
       $('groupPane').innerHTML='<h2>¿Cómo vas a jugar?</h2>'+
@@ -133,10 +136,10 @@
   stage.addEventListener('click',e=>{
     const button=e.target.closest('button');
     if(!button || button.disabled)return;
-    if(button.id==='soloMode' || button.id==='groupMode'){
-      const group=button.id==='groupMode';
-      mode(group);
-      if(!fromPage)setHash(group?'#grupo':'');
+    if(['soloMode','groupMode','weekMode'].includes(button.id)){
+      const name=button.id.slice(0,-4);
+      setHash(name==='week'?'#reto':fromPage||(name==='group'?'#grupo':''));
+      mode(name);
     }
     if(button.id==='createMode')configure();
     if(button.id==='joinMode')enter();
@@ -412,17 +415,18 @@
     if(location.hash===roomHash(room?.host,room?.code))return;
     if(!rondas.length)return;
     if(/^#(sala|dirigir)=/i.test(location.hash))restore();
-    else if(!room && (phase==='menu'||phase==='multi')){
+    else if(!room && (phase==='menu'||phase==='multi'||Reto.active)){
       // Una invitación y el menú pueden abrirse en la misma pestaña sin recargar.
-      if(phase==='multi'){reset();pickLength()}
-      mode(groupLink());
+      if(phase!=='menu'){reset();pickLength()}
+      mode(linkMode());
     }
   });
-  function groupLink(){
-    return location.hash==='#grupo'||new URLSearchParams(location.search).get('grupo')==='1';
+  function linkMode(){
+    if(/^#reto(?:=\d{4}-\d{2}-\d{2})?$/.test(location.hash))return 'week';
+    return location.hash==='#grupo'||new URLSearchParams(location.search).get('grupo')==='1'?'group':'solo';
   }
   function onCatalogueReady(){
-    if(groupLink())mode(true);
+    mode(linkMode());
     restore();
   }
   if(rondas.length)onCatalogueReady();

@@ -1,0 +1,43 @@
+/* El selector sigue la misma jerarquía en los tres modos. */
+.setup .modes{width:min(100%,476px);display:grid;grid-template-columns:1fr .99fr 1.18fr}
+.setup .modes button{min-width:0;white-space:nowrap;letter-spacing:-.02em}
+#weekPane{padding-top:2px}
+.weekDate,.weekButtons,.whats{display:flex;align-items:center;justify-content:center}
+.weekDate{gap:7px;line-height:1.35;color:var(--green);font-size:.96rem;font-weight:700;margin-bottom:8px;text-wrap:balance}
+.weekDate svg{width:20px;height:20px}
+#weekPane h2{line-height:1.18}
+#weekPane h2+p{max-width:415px}
+.weekButtons{gap:18px;margin:21px auto 16px}
+.weekButtons .quiet{color:var(--green);padding:4px 8px;line-height:1.4}
+.weekButtons .primary{padding-inline:22px}
+#weekPane .pastWeek{font-weight:bold;font-size:.94rem;color:var(--wine);margin:0 0 15px}
+.weekNotice{font-size:.9rem;color:var(--green)}
+.weekNotice:empty{display:none}
+.whats{background:var(--green);color:white;min-height:48px;box-shadow:var(--soft);border-radius:30px;font-weight:bold;gap:8px;line-height:1.25;padding:12px 20px}
+.whats:hover{background:#11564e}
+.weekButtons .quiet:hover{color:#11564e}
+.recapTitle{font:400 1.42rem/1.2 var(--serif);letter-spacing:-.03em;color:#49332b;margin:20px 0 12px}
+.nextWeek{color:var(--green);margin:18px auto 0;font-weight:bold;text-wrap:balance}
+.inWeek[data-state=summary] .intro p{display:none}
+.inWeek[data-state=summary] .stage{margin-top:5px}
+.inWeek .summaryPanel .weekDate{margin:0 0 12px}
+#copyText{width:100%;margin-top:20px;height:145px;border:1px solid var(--border);border-radius:8px;font:1rem/1.45 var(--sans);padding:9px}
+@media(max-width:540px){
+  .setup .modes{grid-template-columns:1fr .93fr 1.21fr;padding:3px}
+  .setup .modes button{font-size:clamp(.83rem,3.8vw,1rem);gap:4px;min-height:45px}
+  .setup .modes svg{display:none}
+  .weekButtons{flex-wrap:wrap;gap:3px 13px;margin:16px auto 9px}
+  .weekButtons .quiet{font-size:.95rem}
+  .weekDate{font-size:.92rem}
+  .weekButtons .primary,.whats{font-size:1rem}
+  .whats{padding-inline:16px}
+  .inWeek .summaryPanel .weekButtons{flex-direction:column}
+  .inWeek .summaryPanel .weekDate{display:block;text-wrap:balance}
+  .inWeek .summaryPanel .weekDate svg{display:none}
+  .inWeek .recapTitle{font-size:1.3rem;margin:10px 0}
+}
+@media(max-width:390px){
+  .setup .modes{margin-inline:-6px;width:calc(100% + 12px)}
+  .setup .modes button{letter-spacing:-.035em;font-size:clamp(.78rem,3.85vw,.94rem)}
+  #weekPane .weekButtons{flex-direction:column}
+}
