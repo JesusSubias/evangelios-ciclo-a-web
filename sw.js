@@ -1,4 +1,4 @@
-const APP_VERSION = "20261230-grupo-v101";
+const APP_VERSION = "20261230-juego-v103";
 const CACHE_PREFIX = "evgl-";
 const SHELL_CACHE = `${CACHE_PREFIX}shell-${APP_VERSION}`;
 const RUNTIME_CACHE = `${CACHE_PREFIX}runtime-${APP_VERSION}`;

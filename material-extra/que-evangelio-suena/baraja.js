@@ -9,7 +9,7 @@ function shuffle(list){
 }
 function drawSongs(pool,count,previous=[]){
   // Los domingos de Pascua II y Pentecostés comparten la escena de Jn 20,19-23.
-  const key=s=>[19,25].includes(s.id)?'Jn 20,19-23':s.ref;
+  const key=s=>s.drawKey||s.ref;
   const recent=new Set(previous);
   const fresh=pool.filter(s=>!recent.has(s.id));
   const remaining=pool.filter(s=>recent.has(s.id));

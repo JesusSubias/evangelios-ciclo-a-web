@@ -1,0 +1,134 @@
+/* Partidas en grupo */
+.modes,.roomModes,#roomBar,.responseMeter,#sent,.standings li{display:flex;align-items:center}
+.modes{margin:0 auto 20px;width:min(100%,328px);padding:4px;border-radius:32px;background:#f2eee5}
+.modes button{min-height:43px;flex:1;gap:7px;border-radius:28px;font-weight:bold;color:#61574b}
+.modes button[aria-pressed=true]{background:#fff;color:var(--wine);box-shadow:0 1px 5px #5e371a26}
+.modes button:hover{color:var(--wine)}
+.modes svg{width:20px;height:20px}
+.roomModes{gap:14px;margin:24px auto 18px;justify-content:center}
+.roomModes button{flex:1;min-height:62px;padding:12px;border-radius:16px}
+.outline{color:var(--green);font-weight:bold;min-height:48px;padding:10px 22px;border-radius:32px;border:1px solid var(--green)}
+.outline:hover{background:#e8f4ee}
+.inRoom .intro,[data-state=room] .intro{padding:27px 0 15px}
+.inRoom h1,[data-state=room] h1{font-size:clamp(2rem,4vw,3.8rem)}
+.inRoom .intro p,[data-state=room] .intro p{margin-top:8px}
+[data-state=room] .stage{margin-top:18px}
+.inRoom nav .divider,[data-state=room] nav .divider{display:none}
+#roomBar{width:100%;margin:0 auto 13px;max-width:706px;justify-content:space-between;gap:14px;border-bottom:1px solid #d1bfab;background:#fffcf6cf;border-radius:15px 15px 0 0;padding:0 16px;text-align:left;font-weight:bold;color:var(--green)}
+#roomLabel{overflow-wrap:anywhere;line-height:1.28;padding-block:6px}
+#leaveRoom{color:var(--wine);font-size:.92rem;flex-shrink:0}
+#leaveRoom:hover,#copyURL:hover,#toMenu:hover{text-decoration:underline}
+#liveNotice,#entryError{color:var(--wine);font-weight:bold;max-width:570px;margin:16px auto;text-wrap:balance}
+#liveNotice{background:#fffaf0;border:1px solid #ead8c2;border-radius:14px;padding:12px}
+#entryError:empty{display:none}
+.roomPanel,.responseMeter,#sent{background:#fffefa;border:1px solid var(--border);border-radius:23px;margin:auto;box-shadow:var(--soft);max-width:706px}
+.roomPanel{padding:32px}
+.roomPanel.compact{max-width:500px}
+.roomPanel h2{color:#492e28;letter-spacing:-.042em;font:400 2.1rem/1.16 var(--serif)}
+.roomPanel p{color:#62554a;text-wrap:balance;margin:14px auto;font-size:1.03rem}
+.roomPanel h3{margin:17px auto 12px;font-size:1.1rem}
+.roomPanel input{margin:6px auto 0;display:block;width:100%;font-size:1.08rem;font-weight:400;border:1px solid #cabaac;background:white;padding:13px;border-radius:12px;color:var(--ink)}
+.roomPanel label{display:block;text-align:left;font-weight:bold;margin:21px 0;color:#504033}
+.roomPanel form p{font-size:.93rem;text-align:left}
+#joinCode{text-transform:uppercase;letter-spacing:.12em;font-weight:700}
+#joinCode::placeholder{letter-spacing:normal;text-transform:none;font-weight:400}
+#enterRoom .primary,#begin{width:100%;margin-top:10px}
+#toMenu{margin-top:10px}
+#groupPane p:not(.rules){max-width:390px}
+.hosting{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center;max-width:850px}
+.hosting .participants{border-left:1px solid var(--border);padding-left:32px;min-width:0}
+.invite h2{font-size:1.7rem}
+.invite{min-width:0}
+#qrCode{display:block;margin:10px auto 5px;max-width:294px;width:100%;aspect-ratio:1;height:auto;image-rendering:pixelated}
+.altCode{color:var(--muted);font-size:.92rem}
+.bigCode{font:bold clamp(1.75rem,4vw,2.1rem)/1.4 var(--sans);letter-spacing:.13em;color:var(--wine);display:block;text-indent:.13em}
+#copyURL{font-size:.96rem;color:var(--green)}
+#roster{display:flex;gap:7px;flex-wrap:wrap;list-style-type:none;justify-content:center;margin:10px auto 20px;padding:0;max-height:264px;overflow:auto}
+#roster li{border-radius:16px;background:#f5efe6;color:#604c3e;padding:5px 13px;overflow-wrap:anywhere}
+#roster .mine,.standings .mine{color:var(--green);background:#e9f4ed;font-weight:bold}
+#roster .waiting{background:none;color:var(--muted)}
+.tick{display:grid;place-items:center;background:#e6f4ea;color:var(--green);width:60px;height:60px;border-radius:100%;margin:0 auto 18px;font-size:1.8rem}
+.roomPanel button:disabled,.roomPanel button:disabled:hover{opacity:.52;cursor:default;transform:none}
+.inRoom .choice:disabled{opacity:1;cursor:default;transform:none;box-shadow:var(--soft);border-color:var(--border);background:#fffefa;color:inherit}
+.inRoom .choice.picked:disabled{border-color:var(--tint);box-shadow:0 0 0 2px var(--tint);background:#fbf8ed}
+.inRoom .choice.picked:disabled .choice-text strong{color:var(--tint)}
+.responseMeter,#sent{gap:18px;margin:0 auto 18px;padding:13px 20px;border-radius:17px}
+#sent{font-size:1rem;color:#594b40;justify-content:center;line-height:1.3}
+#sent.confirmed{background:#e5f3ed;color:var(--green);font-weight:700}
+.responseMeter>div{flex:1;text-align:left}
+.responseMeter p{font-weight:bold;color:var(--green);line-height:1.3}
+.inRoom progress{width:100%;height:8px;display:block;appearance:none;border:0;border-radius:10px;overflow:hidden;background:#ece5d9;color:var(--green)}
+.inRoom progress::-webkit-progress-bar{background:#ece5d9}
+.inRoom progress::-webkit-progress-value{background:currentColor;border-radius:10px}
+.inRoom progress::-moz-progress-bar{background:currentColor;border-radius:10px}
+#voteProgress{margin-top:7px}
+.neutral{color:var(--green)}
+.barRow{display:grid;grid-template-columns:1fr auto;gap:4px 14px;font-size:1rem;line-height:1.3;margin:10px 0;color:#675753}
+.barRow progress{grid-column:span 2;color:#b8a18e}
+.barRow.winner,.barRow.winner progress{color:var(--green);font-weight:bold}
+.waitText{font-size:.95rem;color:var(--muted);padding:8px}
+.standings{list-style-type:none;padding:0;margin:16px auto 22px;font-size:1rem;text-align:left}
+.standings li{padding:12px 9px;border-bottom:1px solid #eadfd1;gap:12px}
+.standings li b{color:var(--wine);min-width:24px}
+.standings li span{flex:1;overflow-wrap:anywhere}
+.standings li strong{font-variant-numeric:tabular-nums}
+.resultRoom h3{margin-top:28px}
+.inRoom #player{padding-block:16px}
+.inRoom .transport{margin-top:13px}
+.inRoom #modalInner #stay{margin:15px 16px 0 0}
+@media(min-width:761px) and (max-height:880px){
+ .setup .artwork{margin-bottom:13px}
+ .menu{margin-top:118px}
+ .modes{margin-bottom:16px}
+ [data-state=menu] .intro{padding-top:26px}
+ .inRoom .intro,[data-state=room] .intro{padding:15px 0 12px}
+ .inRoom h1,[data-state=room] h1{font-size:2.55rem}
+ .inRoom .intro p{display:none}
+ .inRoom .choice{min-height:88px;padding-block:6px}
+ .inRoom .options{gap:12px}
+ .inRoom .tools{margin-top:10px}
+}
+@media(max-width:760px){
+ .roomPanel{padding:22px}
+ .roomPanel h2{font-size:1.75rem}
+ .hosting{display:flex;flex-direction:column;gap:5px;max-width:500px}
+ .hosting .participants{border:0;border-top:1px solid var(--border);padding:0;width:100%}
+ #qrCode{max-width:245px;margin:0 auto}
+ .invite h2{font-size:1.47rem}
+ .inRoom .intro,[data-state=room] .intro{padding:18px 0 14px}
+ .inRoom h1,[data-state=room] h1{font-size:clamp(1.58rem,7.5vw,2.45rem)}
+ #roomBar{font-size:.94rem;padding:0 12px;max-width:560px}
+ .inRoom #player{padding-block:12px}
+ .inRoom .transport{margin-top:7px}
+ .inRoom .stage{margin-top:13px}
+ .inRoom .intro p{display:none}
+ #sent,.responseMeter{font-size:.92rem;max-width:560px;padding:10px 13px;gap:12px;margin-bottom:12px}
+ .responseMeter .primary{font-size:.92rem;min-height:44px;padding:10px 14px;max-width:55%}
+ .waitText{font-size:.85rem}
+ .inRoom .choice{min-height:74px;padding-block:6px}
+ .inRoom .options{gap:10px}
+ .inRoom #steps{display:none}
+ .inRoom .metrics{font-size:clamp(.79rem,3.6vw,.98rem);gap:4px}
+ .inRoom .score,.inRoom .count{gap:5px}
+ .modes{margin-bottom:15px}
+ .setup .artwork{margin-bottom:13px}
+}
+@media(max-width:460px){
+ .roomModes{gap:9px}
+ .roomModes button{font-size:.98rem;gap:7px;padding:9px 5px}
+ .roomPanel{padding:20px 16px}
+ .modes button{font-size:.95rem}
+ .roomPanel .lengths button{min-height:82px}
+ .inRoom .choice .scene{max-width:58px}
+ #liveNotice{font-size:.9rem}
+ [data-state=menu] .intro{padding-top:29px}
+ .inRoom .actions .quiet{white-space:nowrap}
+ .inRoom .actions .primary{font-size:.89rem}
+}
+@media(max-width:365px){
+ .roomModes svg,.modes svg,.inRoom .score svg,.inRoom .count svg,.inRoom .actions svg{display:none}
+ .responseMeter{flex-direction:column}
+ .responseMeter .primary{max-width:100%;width:100%}
+ .inRoom #player{padding-inline:10px}
+ .roomPanel h2{font-size:1.57rem}
+}
