@@ -134,7 +134,26 @@ function setStage(html){
   stage.innerHTML=html;stage.className='stage '+phase;
   window.scrollTo(0,0);
 }
-const rondas=[...primeras,...fichas.map(s=>({...s,page:'../../#'+s.date}))];
+const rondas=[];
+async function loadCatalogue(){
+  $('status').textContent='Preparando las canciones…';
+  try{
+    const response=await fetch('catalogo.json',{cache:'no-cache'});
+    if(!response.ok)throw Error('catalogue');
+    const entries=await response.json();
+    if(!Array.isArray(entries)||entries.length<10||new Set(entries.map(s=>s.id)).size!==entries.length)throw Error('catalogue');
+    rondas.splice(0,rondas.length,...entries.map(song=>({...song,page:'../../#'+song.date})));
+  }catch{
+    phase='menu';document.body.dataset.state='menu';
+    setStage('<section class="summaryPanel"><h2>No se han cargado las canciones</h2><p>Comprueba la conexión e inténtalo de nuevo.</p><button class="primary" id="retry">Volver a intentar</button></section>');
+    $('status').textContent='No se han cargado las canciones.';
+    $('retry').onclick=()=>{$('retry').disabled=true;loadCatalogue()};
+    return;
+  }
+  pickLength();
+  document.dispatchEvent(new Event('evgl:ready'));
+}
+
 // Una visita desde la cabecera conserva la ficha de origen al regresar.
 if (/^#\d{4}-\d{2}-\d{2}$/.test(location.hash)) {
   document.querySelector('.brand').hash=location.hash;
@@ -312,4 +331,4 @@ document.addEventListener('keydown',e=>{
 });
 document.addEventListener('click',e=>{if(e.target.closest('a'))stop();});
 window.addEventListener('pagehide',stop);
-pickLength();
+loadCatalogue();
