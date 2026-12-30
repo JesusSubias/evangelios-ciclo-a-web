@@ -1,0 +1,174 @@
+@font-face{font-family:Fraunces;src:url(../que-evangelio-suena/letras/lectura.woff) format("woff");font-display:swap}
+@font-face{font-family:Fraunces;src:url(../que-evangelio-suena/letras/cursiva.woff) format("woff");font-style:italic;font-display:swap}
+@font-face{font-family:DM;src:url(../que-evangelio-suena/letras/normal.woff) format("woff");font-display:swap}
+@font-face{font-family:DM;src:url(../que-evangelio-suena/letras/fuerte.woff) format("woff");font-weight:700;font-display:swap}
+:root{
+ --paper:#fcf9f2;--white:#fffefa;--wine:#802338;--ink:#322924;--muted:#6d625b;--green:#196d64;--line:#e4d9ca;
+ --serif:Fraunces,Georgia,serif;--sans:DM,system-ui,sans-serif;
+ font:100%/1.45 var(--sans);color:var(--ink);background:var(--paper);color-scheme:light
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body,h1,h2,h3,p{margin:0}
+body{min-width:290px;-webkit-font-smoothing:antialiased}
+button,a,input,summary{font:inherit;color:inherit;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+button,a,summary{cursor:pointer;text-decoration:none}
+button{border:0;background:none;padding:0;display:inline-flex;align-items:center;justify-content:center}
+i,svg{display:block;width:1.28em;height:1.28em;flex:none}
+:focus-visible{outline:3px solid var(--green);outline-offset:3px}
+.sr{position:absolute;height:1px;width:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+header{background:#fffcf6;border-bottom:1px solid var(--line);position:relative;z-index:5}
+.top,.brand,summary,nav a,.record,.origin a,.controls,.transport,.timeline,.lyricHeading,.switch,.search,.tracks h3{display:flex;align-items:center}
+.top{width:min(1216px,92%);margin:auto;min-height:72px;justify-content:space-between;gap:12px}
+.brand{font:1.44rem/1.1 var(--serif);letter-spacing:-.04em;color:var(--wine);gap:10px}
+details{position:relative}
+summary{gap:7px;min-height:40px;padding:5px 12px;border:1px solid #8023384d;border-radius:8px;font-size:.94rem;font-weight:700;list-style:none;color:var(--wine)}
+summary::-webkit-details-marker{display:none}
+summary i{font-size:.83rem}details[open] summary i{transform:rotate(180deg)}
+details[open] summary,summary:hover{background:#f6eaea}
+nav{position:absolute;top:calc(100% + 9px);right:0;width:min(280px,92vw);padding:6px;border:1px solid var(--line);border-radius:12px;background:var(--white);box-shadow:0 10px 24px #51351b24}
+nav a{gap:13px;font-weight:700;color:var(--wine);padding:13px;border-radius:8px}
+nav a:hover,nav a[aria-current]{background:#e8f3ef;color:var(--green)}
+main{position:relative;isolation:isolate;padding:0 24px max(34px,env(safe-area-inset-bottom))}
+main::before{content:"";position:absolute;inset:0 0 auto;height:clamp(310px,29vw,430px);z-index:-1;background:50% 50%/cover no-repeat url(../que-evangelio-suena/img/orilla.webp);mask-image:linear-gradient(black 63%,transparent)}
+h1{padding:clamp(24px,3.8vh,52px) 0 clamp(25px,3.65vh,48px);font:400 clamp(2.6rem,4vw,4rem)/1.07 var(--serif);letter-spacing:-.053em;text-align:center;color:#3f2925}
+h1 em{color:var(--wine)}
+.album{
+  --gutter:clamp(23px,3vw,44px);
+  display:grid;margin:auto;width:min(1110px,100%);height:clamp(574px,calc(92dvh - 180px),860px);
+  grid-template-columns:39% 61%;grid-template-rows:auto minmax(0,1fr);
+  grid-template-areas:"list player" "list lyrics";
+  border:1px solid var(--line);border-radius:24px;
+  background:var(--white);box-shadow:0 16px 38px -12px #50382126,0 2px 6px #6341190b;
+  overflow:hidden
+}
+#list{grid-area:list;min-height:0;display:flex;flex-direction:column;border-right:1px solid var(--line);background:#fffcf6}
+.search{flex:none;gap:9px;margin:22px 22px 10px;padding-inline:14px;height:44px;background:white;border-radius:11px;border:1px solid #dacfbf;color:var(--muted)}
+.search:focus-within{outline:2px solid var(--green)}
+.search i{font-size:.94rem}
+.search input{padding:0;min-width:0;width:100%;height:100%;color:var(--ink);font:1rem var(--sans);border:0;outline:0;background:none}
+input::placeholder{color:#756d63;opacity:1}
+.tracks,.words{min-height:0;overflow-y:auto;scrollbar-width:thin;scrollbar-color:#d6c6b0 transparent;overscroll-behavior:contain}
+.tracks{padding:0 12px 12px;scroll-padding:4px}
+.tracks h3{margin:4px 11px 9px;justify-content:space-between;color:var(--green);font-size:.82rem;font-weight:700}
+.tracks h3:not(:first-child){margin-top:19px;border-top:1px solid var(--line);padding-top:17px}
+.tracks h3 span{font-size:.8rem;color:var(--muted);font-weight:400}
+.song{display:grid;grid-template-columns:46px minmax(0,1fr) auto 22px;gap:13px;width:100%;text-align:left;border-radius:12px;padding:10px 11px;min-height:68px}
+.song img{width:46px;height:46px;object-fit:cover;border-radius:7px;box-shadow:0 1px 5px #321e2225}
+.names strong,.names small{display:block;line-height:1.28}
+.names strong{font-size:1.01rem;letter-spacing:-.02em}
+.names small{font-size:.85rem;color:var(--muted);margin-top:3px}
+.time,.timeline{font-size:.8rem;font-variant-numeric:tabular-nums;color:var(--muted)}
+.state{justify-self:end;font-size:.68rem;color:#826f61}
+.song[aria-current=true]{background:#f5e8e9;color:var(--wine)}
+.song[aria-current=true] small,.song[aria-current=true] .time,.song[aria-current=true] .state{color:var(--wine)}
+.playing .song[aria-current=true] .state{font-size:.88rem}
+#empty{text-align:center;padding:30px 12px;color:var(--muted)}
+#clear{padding:12px 0;color:var(--green);text-decoration:underline}
+#player{grid-area:player;min-width:0;position:relative;padding:clamp(24px,3.6vh,42px) var(--gutter) 18px}
+.record{gap:clamp(20px,2.1vw,32px)}
+#photo{border-radius:13px;width:clamp(114px,11vw,150px);height:auto;aspect-ratio:1;object-fit:cover;box-shadow:0 6px 18px #24120925}
+.metadata{flex:1}
+h2{font:400 clamp(1.7rem,2.6vw,2.55rem)/1.1 var(--serif);letter-spacing:-.049em;overflow-wrap:anywhere;text-wrap:balance}
+.origin{margin-top:11px;font-size:1.05rem;color:var(--green);font-weight:700}
+.origin a{gap:7px;width:fit-content}
+.origin a i{font-size:.9rem}
+.origin a i:last-child{font-size:.75rem}
+.origin a:hover span{text-decoration:underline;text-underline-offset:4px}
+#reading{font-size:.91rem;margin-top:6px;color:var(--muted)}
+.timeline{gap:13px;margin:17px 0 11px;font-size:.85rem}
+.track{height:44px;position:relative;flex:1}
+#wave,#seek{position:absolute;inset:0;width:100%;height:100%}
+#seek{cursor:pointer;opacity:0;margin:0}
+.track:focus-within:has(:focus-visible){outline:2px solid var(--green);outline-offset:3px}
+.controls{justify-content:space-between}
+.transport{gap:13px}
+.controls a,.controls button{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%}
+.controls button{font-size:1.1rem}
+.controls .tool{color:var(--muted);font-size:1rem}
+#play{background:var(--wine);color:white;width:57px;height:57px;box-shadow:0 4px 12px #80233827}
+#play svg{width:56%;height:56%}
+#message{position:absolute;bottom:4px;left:50%;transform:translateX(-50%);max-width:92%;width:max-content;border-radius:8px;padding:8px 13px;background:#28231f;color:#fff;font-size:.9rem;z-index:2}
+#lyrics{display:flex;flex-direction:column;grid-area:lyrics;min-height:0;border-top:1px solid var(--line);margin:0 var(--gutter)}
+.lyricHeading{gap:8px;padding:16px 0 10px;color:var(--wine)}
+.lyricHeading h3{font:400 1.24rem var(--serif);letter-spacing:-.025em}
+.lyricHeading i{font-size:.94rem}
+.words{white-space:pre-line;font-size:1.075rem;line-height:1.58;padding:0 12px 24px 0;margin-bottom:12px;overflow-wrap:anywhere}
+.switch{display:none}
+dialog{background:var(--white);border:1px solid var(--line);border-radius:16px;width:min(430px,91vw);padding:24px}
+dialog::backdrop{background:#2c1f1844}
+dialog h2{font-size:1.6rem}
+dialog input{width:100%;margin:16px auto;padding:10px;border:1px solid var(--line);background:transparent}
+dialog button{background:var(--wine);color:white;border-radius:8px;padding:10px 18px}
+@media (hover:hover){
+  .song:hover:not([aria-current=true]),.controls .tool:hover,.transport button:hover{background:#efe8dd;color:var(--wine)}
+  #play:hover{background:#692032;color:white}
+}
+@media(max-width:980px){
+  .album{grid-template-columns:42% 58%;--gutter:24px}
+  .search{margin:16px 14px 10px;padding-inline:10px}
+  .tracks{padding-inline:6px}
+  .song{grid-template-columns:40px 1fr auto 16px;gap:8px;padding:8px;min-height:62px}
+  .song img{width:40px;height:40px}
+  .names strong{font-size:.96rem}
+  .record{gap:18px}
+  #photo{width:104px}
+  #reading{font-size:.82rem}
+  .origin{font-size:.98rem}
+  .words{font-size:1rem}
+}
+@media(max-width:760px){
+  .top{width:94%;min-height:61px}
+  .brand{gap:7px;font-size:1.14rem}
+  .brand img{width:31px;height:31px}
+  summary{font-size:.84rem;padding:4px 8px;gap:3px;min-height:35px}
+  main{padding:0 14px 18px}
+  main::before{height:254px;background-size:auto 100%;background-position:43% center}
+  h1{font-size:clamp(1.94rem,7.6vw,2.65rem);padding:22px 0}
+  .album{--gutter:18px;width:min(550px,100%);border-radius:19px;
+    grid-template-columns:100%;grid-template-rows:auto auto 1fr;
+    grid-template-areas:"player" "switch" "content";height:clamp(590px,calc(100dvh - 165px),940px)}
+  #player{padding:18px var(--gutter) 10px}
+  .record{gap:15px}
+  #photo{width:clamp(82px,21vw,100px);border-radius:9px}
+  h2{font-size:clamp(1.37rem,5.4vw,1.8rem)}
+  .origin{font-size:.9rem;margin-top:6px}
+  .origin a{gap:4px}
+  .origin a i{display:none}
+  .origin a i:last-child{display:block}
+  #reading{font-size:.78rem;margin-top:4px;line-height:1.32}
+  .timeline{margin:11px auto 4px;gap:8px;font-size:.76rem}
+  .track{height:38px}
+  #play{width:49px;height:49px}
+  .controls .tool{font-size:.95rem}
+  .transport{gap:6px}
+  .switch{display:flex;grid-area:switch;border-block:1px solid var(--line)}
+  .switch button{flex:1;gap:6px;min-height:45px;border-bottom:3px solid transparent;padding-top:3px;font-size:.95rem;color:var(--muted);font-weight:700}
+  .switch button[aria-pressed=true]{color:var(--wine);border-color:var(--wine)}
+  .switch i{font-size:.85rem}
+  #total{font-weight:400;font-size:.78rem}
+  #lyrics,#list{grid-area:content;border:0}
+  [data-view=list] #lyrics,[data-view=lyrics] #list,.lyricHeading{display:none}
+  .search{margin:12px 15px 7px;height:40px}
+  .tracks{padding-inline:7px}
+  .song{grid-template-columns:41px 1fr auto 20px;gap:10px}
+  .words{margin:16px 0 8px;padding:0 6px 22px 0;font-size:1.025rem;line-height:1.55}
+}
+@media(max-width:425px){
+  .brand{font-size:1.03rem;gap:5px}
+  summary{font-size:.77rem;padding-inline:6px}
+  .top{gap:4px}
+  .brand img{height:28px;width:28px}
+}
+@media(max-width:369px){
+  .brand{font-size:.98rem}
+  .brand img{display:none}
+  main{padding-inline:9px}
+  .album{--gutter:13px}
+  .record{gap:11px}
+  #photo{width:74px}
+  .song{grid-template-columns:38px 1fr auto 16px;gap:8px}
+  .names strong{font-size:.92rem}
+  .names small{font-size:.8rem}
+  .transport{gap:2px}
+}
