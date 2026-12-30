@@ -262,7 +262,7 @@ function lesson(song){
     '<section class="inquiry"><h3>'+icon('book')+'Vuelve al texto</h3>'+
     '<p>'+song.question+' '+bibleLink(song.answerRef)+'</p>'+
     '<details class="other"><summary>Descubrir la respuesta</summary><p>'+song.answer+'</p></details></section>'+
-    '<section class="augustine"><h3>Con San Agustín</h3><p>'+ag.comment+'</p>'+
+    '<section class="augustine"><h3>Con san Agustín</h3><p>'+ag.comment+'</p>'+
     '<a class="citation" href="'+ag.url+'" target="_blank" rel="noopener noreferrer">'+ag.source+'</a></section>'+
     '<section class="share"><h3>Para compartir</h3><p>'+song.discussion+'</p></section>'+
     '</section>';
