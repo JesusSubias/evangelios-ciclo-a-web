@@ -129,10 +129,10 @@ function choose(next,autoplay=false,scroll=false){
   $('words').textContent=song.lyrics;
   $('words').scrollTop=0;
   $('lyrics').scrollTop=0;
-  document.title=song.title+' · Canciones en inglés · Evangelios del domingo';
+  document.title=song.title+' · El Evangelio con otro acento · Evangelios del domingo';
   if(location.hash||song.i!==0)history.replaceState(null,'',location.pathname+location.search+'#'+song.slug);
   if('mediaSession' in navigator && window.MediaMetadata) {
-    navigator.mediaSession.metadata=new MediaMetadata({title:song.title,artist:'Evangelios del domingo',album:'Canciones en inglés',artwork:[{src:new URL(song.photo,location.href).href}]});
+    navigator.mediaSession.metadata=new MediaMetadata({title:song.title,artist:'Evangelios del domingo',album:'El Evangelio con otro acento',artwork:[{src:new URL(song.photo,location.href).href}]});
   }
   refresh();position();
   if(scroll)showTrack();

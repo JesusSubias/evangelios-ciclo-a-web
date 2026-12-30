@@ -1768,7 +1768,7 @@ svg {
   right: 0;
   top: calc(100% + 9px);
   z-index: 45;
-  width: min(328px, calc(100vw - 32px));
+  width: min(386px, calc(100vw - 32px));
   border-radius: 12px;
   padding: 6px;
   border: 1px solid var(--line);
@@ -1796,6 +1796,7 @@ svg {
 }
 .extras-panel a + a { margin-top: 3px; }
 .extras-panel [data-english-link] .extras-note { background: var(--teal); }
+.extras-panel strong, .extras-panel small { text-wrap: balance; }
 .extras-panel strong { font: bold 1.12rem/1.2 var(--serif); }
 .extras-panel small { display: block; margin-top: 4px; color: var(--muted); font-size: .86rem; }
 .extras-panel a > svg { color: var(--teal); }
