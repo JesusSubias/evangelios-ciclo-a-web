@@ -61,7 +61,7 @@ const seasonColors = {
 };
 
 const app = document.querySelector("#app");
-const DATA_VERSION = "20261230-reto-v104";
+const DATA_VERSION = "20261230-acento-v105";
 // Activate only after verifying ownership, a private dashboard and aggregate-only storage.
 const GOATCOUNTER_ENDPOINT = "https://evangelios-ciclo-a.goatcounter.com/count";
 const ENTRY_CONTENT_SCHEMA = "integrated-gospel-v2";
@@ -503,7 +503,7 @@ function ensureShell() {
           </a>
           <a href="material-extra/canciones-en-ingles/" data-english-link>
             <span class="extras-note">${ICONS.music}</span>
-            <span><strong>Canciones en inglés</strong><small>Escuchar y seguir la letra</small></span>
+            <span><strong>El Evangelio con otro acento</strong><small>Canciones en inglés para escuchar y seguir la letra</small></span>
             ${ICONS.chevron}
           </a>
         </nav>
