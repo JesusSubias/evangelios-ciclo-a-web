@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#fcf9f2">
+  <meta name="description" content="Escucha una canción y elige qué pasaje del Evangelio ha inspirado su letra. Juega con 5 o 10 canciones y comenta las respuestas en grupo.">
+  <title>¿Qué Evangelio suena? · Evangelios del domingo</title>
+  <link rel="icon" href="img/libro.svg">
+  <link rel="preload" href="img/orilla.webp" as="image">
+  <link rel="preload" href="letras/lectura.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="estilo.css?v=5">
+  <script defer src="ondas.js"></script>
+  <script defer src="canciones.js?v=5"></script>
+  <script defer src="catalogo.js?v=5"></script>
+  <script defer src="baraja.js?v=5"></script>
+  <script defer src="juego.js?v=5"></script>
+</head>
+<body data-state="menu">
+  <header>
+    <div class="top">
+      <a class="brand" href="../../" title="Volver a la ficha del domingo">
+        <img src="img/libro.svg" width="40" height="40" alt="">
+        <span>Evangelios del domingo</span>
+      </a>
+      <nav aria-label="Controles de la partida">
+        <button id="info" class="quiet" aria-label="Cómo jugar" title="Cómo jugar"><i data-icon="question"></i><span>Cómo jugar</span></button>
+        <span class="divider"></span>
+        <button hidden id="reset" class="quiet" aria-label="Reiniciar partida" title="Reiniciar partida"><i data-icon="replay"></i><span>Reiniciar</span></button>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <div class="lake" aria-hidden="true"></div>
+    <section class="intro">
+      <h1>¿Qué Evangelio <em>suena?</em></h1>
+      <p id="subtitle">Escucha una canción y descubre el Evangelio que hay detrás.</p>
+    </section>
+    <section hidden id="player" aria-label="Reproductor">
+      <div class="metrics">
+        <div class="count"><i data-icon="music"></i><span id="round"></span></div>
+        <div id="steps" aria-hidden="true"></div>
+        <div class="score"><i data-icon="trophy"></i><span id="score"></span></div>
+      </div>
+      <div class="transport">
+        <button type="button" class="play" id="play" aria-label="Escuchar fragmento"></button>
+        <div class="track">
+          <div class="timeline">
+            <canvas id="wave" aria-hidden="true"></canvas>
+            <input id="seek" aria-label="Posición en el fragmento" type="range" min="0" max="21" step="0.05" value="0">
+          </div>
+          <div class="timing"><span id="elapsed">0:00</span><span id="duration"></span></div>
+        </div>
+        <button id="repeat" class="repeat" title="Escuchar desde el principio" aria-label="Escuchar desde el principio"><i data-icon="repeat"></i></button>
+      </div>
+      <p id="playerNotice" role="status" hidden></p>
+      <audio id="clip" preload="auto" playsinline></audio>
+    </section>
+    <div class="stage" id="stage"></div>
+    <div id="status" aria-live="polite" class="sr"></div>
+    <noscript>Activa JavaScript para jugar.</noscript>
+  </main>
+  <dialog id="modal" aria-labelledby="modalHeading">
+    <button id="dismiss" class="close" aria-label="Cerrar"><i data-icon="x"></i></button>
+    <div id="modalInner"></div>
+  </dialog>
+</body>
+</html>

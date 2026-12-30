@@ -61,7 +61,7 @@ const seasonColors = {
 };
 
 const app = document.querySelector("#app");
-const DATA_VERSION = "20261226-para-no-saber-hablar-v98";
+const DATA_VERSION = "20261230-juego-v99";
 // Activate only after verifying ownership, a private dashboard and aggregate-only storage.
 const GOATCOUNTER_ENDPOINT = "https://evangelios-ciclo-a.goatcounter.com/count";
 const ENTRY_CONTENT_SCHEMA = "integrated-gospel-v2";
@@ -144,7 +144,7 @@ function renderPrivacyNotice() {
       <div class="privacy-copy">
         ${statistics}
         <p>La web está alojada en GitHub Pages. Este servicio registra las direcciones IP por motivos de seguridad, independientemente del contador de visitas. Más información en la <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection" target="_blank" rel="noopener noreferrer">documentación de GitHub Pages</a>.</p>
-        <p>Los marcadores, los ajustes de lectura y el contenido que guardes para usar sin conexión permanecen en tu navegador y no se envían al contador.</p>
+        <p>Los marcadores, los ajustes de lectura, las canciones sorteadas en tu última partida y el contenido que guardes para usar sin conexión permanecen en tu navegador y no se envían al contador.</p>
       </div>
     </dialog>
   `;
@@ -493,6 +493,16 @@ function ensureShell() {
           </select>
         </div>
       </div>
+      <details class="extras">
+        <summary>Material extra ${ICONS.chevron}</summary>
+        <nav class="extras-panel" aria-label="Material extra">
+          <a href="material-extra/que-evangelio-suena/" data-game-link>
+            <span class="extras-note">${ICONS.music}</span>
+            <span><strong>¿Qué Evangelio suena?</strong><small>Jugar con 5 o 10 canciones</small></span>
+            ${ICONS.chevron}
+          </a>
+        </nav>
+      </details>
       <div class="top-actions-region"></div>
     </header>
     <div class="status-region" role="status" aria-live="polite" aria-atomic="true"></div>
@@ -573,7 +583,12 @@ function render(options = {}) {
   ensureShell();
   app.querySelector("#cycle-select").value = entry.cycle || "A";
 
+  const extras = app.querySelector(".extras");
   const entryChanged = app.dataset.entryId !== entry.id;
+  if (entryChanged) {
+    extras.open = false;
+    extras.querySelector("[data-game-link]").hash = entry.id;
+  }
   const audioPreferences = entryChanged ? captureAudioPreferences() : null;
   app.dataset.entryId = entry.id;
   app.dataset.entryReady = selectedEntryIsReady() ? "true" : "false";
@@ -1281,6 +1296,22 @@ function handleDocumentKeydown(event) {
 
 function bindEvents() {
   if (eventsBound) return;
+  const extras = app.querySelector(".extras");
+  const closeExtras = event => {
+    if (extras.open && !extras.contains(event.target)) extras.open = false;
+  };
+  document.addEventListener("click", closeExtras);
+  document.addEventListener("focusin", closeExtras);
+  extras.addEventListener("keydown", event => {
+    if (event.key === "Escape" && extras.open) {
+      event.preventDefault();
+      extras.open = false;
+      extras.querySelector("summary").focus();
+    }
+  });
+  extras.querySelector("[data-game-link]").addEventListener("click", () => {
+    extras.open = false;
+  });
   app.addEventListener("change", event => {
     if (event.target.id !== "cycle-select") return;
     const choices = state.manifest.entries.filter(e => (e.cycle || "A") === event.target.value);
