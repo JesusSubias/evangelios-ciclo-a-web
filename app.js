@@ -61,7 +61,7 @@ const seasonColors = {
 };
 
 const app = document.querySelector("#app");
-const DATA_VERSION = "20261230-acento-v105";
+const DATA_VERSION = "20261231-libro-v106";
 // Activate only after verifying ownership, a private dashboard and aggregate-only storage.
 const GOATCOUNTER_ENDPOINT = "https://evangelios-ciclo-a.goatcounter.com/count";
 const ENTRY_CONTENT_SCHEMA = "integrated-gospel-v2";
@@ -484,7 +484,7 @@ function ensureShell() {
   app.innerHTML = `
     <header class="topbar">
       <div class="brand">
-        <div class="brand-mark">${ICONS.book}</div>
+        <img class="brand-mark" src="assets/icons/app-icon-192.png?v=0f749d08" width="42" height="42" alt="" />
         <div class="brand-copy">
           <h1>Evangelios del domingo</h1>
           <select class="cycle" id="cycle-select" aria-label="Cambiar de ciclo litúrgico">
