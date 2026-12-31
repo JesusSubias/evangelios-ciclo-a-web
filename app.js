@@ -61,7 +61,7 @@ const seasonColors = {
 };
 
 const app = document.querySelector("#app");
-const DATA_VERSION = "20261231-libro-v107";
+const DATA_VERSION = "20261231-instagram-v108";
 // Activate only after verifying ownership, a private dashboard and aggregate-only storage.
 const GOATCOUNTER_ENDPOINT = "https://evangelios-ciclo-a.goatcounter.com/count";
 const ENTRY_CONTENT_SCHEMA = "integrated-gospel-v2";
@@ -505,6 +505,11 @@ function ensureShell() {
             <span class="extras-note">${ICONS.music}</span>
             <span><strong>El Evangelio con otro acento</strong><small>Canciones en inglés para escuchar y seguir la letra</small></span>
             ${ICONS.chevron}
+          </a>
+          <a href="https://www.instagram.com/evangeliosdeldomingo/" target="_blank" rel="noopener noreferrer">
+            <span class="extras-note"><svg aria-hidden="true" viewBox="0 0 24 24" width="25" height="25" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.3"/><circle cx="17.5" cy="6.5" r="1.15" fill="currentColor" stroke="none"/></svg></span>
+            <span><strong>Instagram</strong><small>@evangeliosdeldomingo</small></span>
+            <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg>
           </a>
         </nav>
       </details>
