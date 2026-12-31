@@ -140,7 +140,7 @@ const canciones = [
     "date": "2026-12-27",
     "day": "27 de diciembre de 2026",
     "ref": "Lc 2,22-40",
-    "photo": "../que-evangelio-suena/img/evangelio.jpeg"
+    "photo": "imagenes/whos-holding-who.webp"
   },
   {
     "slug": "ive-got-all-night",
