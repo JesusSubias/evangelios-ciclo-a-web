@@ -1,4 +1,4 @@
-const APP_VERSION = "20261231-libro-v106";
+const APP_VERSION = "20261231-libro-v107";
 const CACHE_PREFIX = "evgl-";
 const SHELL_CACHE = `${CACHE_PREFIX}shell-${APP_VERSION}`;
 const RUNTIME_CACHE = `${CACHE_PREFIX}runtime-${APP_VERSION}`;
@@ -17,6 +17,7 @@ const SHELL_RESOURCES = [
   "./",
   "./index.html",
   ...VERSIONED_SHELL,
+  "./assets/icons/libro-y-dialogo-128.png?v=0f749d08",
   "./assets/icons/app-icon-192.png?v=0f749d08",
   "./assets/icons/app-icon-512.png?v=0f749d08",
   "./assets/icons/apple-touch-icon.png?v=0f749d08",
@@ -284,6 +285,12 @@ self.addEventListener("fetch", (event) => {
 
   if (url.pathname.endsWith(".json")) {
     event.respondWith(networkFirst(request));
+    return;
+  }
+
+  // Match the exact icon revision, even while the previous cache is being retired.
+  if (url.searchParams.has("v") && url.pathname.startsWith(new URL("assets/icons/", self.registration.scope).pathname)) {
+    event.respondWith(cacheFirst(request));
     return;
   }
 
