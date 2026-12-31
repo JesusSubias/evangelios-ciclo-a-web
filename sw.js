@@ -1,4 +1,4 @@
-const APP_VERSION = "20261230-acento-v105";
+const APP_VERSION = "20261231-libro-v106";
 const CACHE_PREFIX = "evgl-";
 const SHELL_CACHE = `${CACHE_PREFIX}shell-${APP_VERSION}`;
 const RUNTIME_CACHE = `${CACHE_PREFIX}runtime-${APP_VERSION}`;
@@ -17,9 +17,10 @@ const SHELL_RESOURCES = [
   "./",
   "./index.html",
   ...VERSIONED_SHELL,
-  "./assets/icons/app-icon-192.png",
-  "./assets/icons/app-icon-512.png",
-  "./assets/icons/apple-touch-icon.png",
+  "./assets/icons/app-icon-192.png?v=0f749d08",
+  "./assets/icons/app-icon-512.png?v=0f749d08",
+  "./assets/icons/apple-touch-icon.png?v=0f749d08",
+  "./assets/icons/favicon-32.png?v=0f749d08",
 ];
 
 function scopedUrl(path) {
