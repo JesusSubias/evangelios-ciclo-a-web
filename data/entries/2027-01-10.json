@@ -1,0 +1,234 @@
+{
+  "id": "2027-01-10",
+  "contentSchema": "integrated-gospel-v2",
+  "readings": [
+    {
+      "ref": "Mc 1, 7-11",
+      "context": "Evangelio"
+    }
+  ],
+  "pastoral": "La canción expresa nuestra fe en un Dios que sale a buscarnos. El niño espera que tiemblen las montañas. En el Jordán, el Espíritu baja como una paloma. El fotógrafo de la viñeta lleva toda la vida esperando una señal del cielo. ¿Qué está a punto de borrar?",
+  "meeting": {
+    "title": "Schízō",
+    "subtitle": "«Rasgas el cielo de parte a parte y a mí me rozas como el aire».",
+    "duration": "70 minutos",
+    "key": {
+      "title": "En el Jordán",
+      "text": "Schízō (σχίζω) significa «rasgar» o «desgarrar». En el Jordán se rasgan los cielos. Al morir Jesús se rasga el velo del templo.",
+      "quote": "«Tú eres mi Hijo amado, en ti me complazco» (Mc 1,11).",
+      "steps": [
+        {
+          "title": "Esperar",
+          "text": "Juan anuncia a alguien más fuerte que él. ¿Qué espero de Dios cuando rezo?"
+        },
+        {
+          "title": "Acercarse",
+          "text": "Jesús llega de Nazaret y se deja bautizar. ¿Dónde lo habría buscado yo?"
+        },
+        {
+          "title": "Rasgar",
+          "text": "Jesús ve rasgarse los cielos al salir del agua. ¿Qué le pedía a Dios el niño de la canción?"
+        },
+        {
+          "title": "Descender",
+          "text": "El Espíritu baja hacia él como una paloma. ¿Qué detalle habría pasado por alto?"
+        },
+        {
+          "title": "Escuchar",
+          "text": "Desde el cielo, el Padre habla a su Hijo. ¿A quién se dirige la voz del cielo?"
+        }
+      ]
+    },
+    "resonancesEyebrow": "Cuatro resonancias bíblicas",
+    "resonancesTitle": "¿Cómo se acerca Dios?",
+    "resonances": [
+      {
+        "ref": "Is 63,19",
+        "title": "El cielo que esperamos",
+        "quote": "¡Ojalá rasgases el cielo y descendieses!",
+        "text": "El pueblo pide a Dios que baje. ¿Cómo sabría yo que ha escuchado mi oración?"
+      },
+      {
+        "ref": "1 Re 19,11-13",
+        "title": "El susurro de la brisa",
+        "quote": "El susurro de una brisa suave",
+        "text": "Elías se cubre el rostro al oír la brisa. ¿Qué presencia discreta podría pasarme inadvertida?"
+      },
+      {
+        "ref": "Mc 15,37-39",
+        "title": "El segundo desgarro",
+        "quote": "El velo del templo se rasgó en dos",
+        "text": "Un centurión ve morir a Jesús. ¿Cómo puedo reconocer a Dios en una situación de aparente fracaso?"
+      },
+      {
+        "ref": "1 Jn 4,9-10.19",
+        "title": "Él nos amó primero",
+        "quote": "Él nos amó primero",
+        "text": "Dios nos envía a su Hijo. ¿Cómo cambiaría mi oración si creyera que él ya ha salido a buscarme?"
+      }
+    ],
+    "synthesis": "El niño espera que tiemblen las montañas. En el Jordán, el Espíritu baja como una paloma.",
+    "question": "¿En qué dirección busco a Dios? ¿En qué dirección se mueve él?",
+    "agendaTitle": "Toda la vida queriendo subir",
+    "agenda": [
+      {
+        "time": "00–08",
+        "title": "Escuchar",
+        "instruction": "Escuchad la canción y guardad un minuto de silencio. Compartid un verso o una imagen.",
+        "question": "¿Qué verso me gustaría volver a escuchar?"
+      },
+      {
+        "time": "08–20",
+        "title": "Recordar",
+        "instruction": "Volved a la ventana del niño. Hablad por parejas de cómo os imaginabais a Dios de pequeños.",
+        "question": "¿Qué esperaba de Dios cuando era niño?"
+      },
+      {
+        "time": "20–38",
+        "title": "Iluminar",
+        "instruction": "Leed Mc 1,7-11 y Mc 15,37-39. Relacionad cada resonancia con un verso de la canción.",
+        "question": "¿Qué se rasga en cada escena?"
+      },
+      {
+        "time": "38–58",
+        "title": "Descubrir",
+        "instruction": "Mirad la viñeta. Imaginad que esta semana cabe en una foto. ¿Qué queda fuera del encuadre?",
+        "question": "¿Qué estuve a punto de borrar de mi foto?"
+      },
+      {
+        "time": "58–70",
+        "title": "Interiorizar",
+        "instruction": "Leed la última estrofa y el texto de san Agustín (Confesiones, X, 27, 38). «Y he aquí que tú estabas dentro de mí y yo fuera, y por fuera te andaba buscando». Elegid un gesto concreto y rezad juntos.",
+        "question": "¿A quién quiero acercarme esta semana?"
+      }
+    ],
+    "criterion": "Cada uno decide qué quiere compartir. Podemos escuchar y acompañar sin tener que explicar el dolor de nadie.",
+    "deckPublicPath": "assets/presentations/2027-01-10-schizo-reunion.pptx"
+  },
+  "gospel": {
+    "summary": [
+      "Juan anuncia que detrás de él viene alguien más fuerte, que bautizará con Espíritu Santo. Llega Jesús desde Nazaret y se deja bautizar por Juan en el Jordán. Al salir del agua ve rasgarse los cielos y al Espíritu bajar hacia él como una paloma. Una voz se dirige a él y lo llama Hijo amado.",
+      "La canción expresa nuestra fe en un Dios que sale a buscarnos. El niño espera que tiemblen las montañas. En el Jordán, el Espíritu baja como una paloma. El fotógrafo de la viñeta lleva toda la vida esperando una señal del cielo. ¿Qué está a punto de borrar?"
+    ],
+    "ceeLinks": [
+      {
+        "ref": "Mc 1, 7-11",
+        "context": "Evangelio",
+        "url": "https://www.conferenciaepiscopal.es/biblia/marcos/#cap1"
+      }
+    ]
+  },
+  "song": {
+    "title": "Schízō",
+    "lyrics": [
+      {
+        "lines": [
+          "¡Ojalá rasgases el cielo!",
+          "¡Ojalá bajases ya!",
+          "Me contaban que a tu paso",
+          "los montes iban a temblar."
+        ]
+      },
+      {
+        "lines": [
+          "De niño, en noches de tormenta,",
+          "cuando todos se iban a acostar,",
+          "dejaba mi ventana entreabierta",
+          "por si querías entrar."
+        ]
+      },
+      {
+        "lines": [
+          "Con los años la cerré.",
+          "No sé cuándo me creí",
+          "que, si tú tardabas tanto,",
+          "me tocaba a mí subir."
+        ]
+      },
+      {
+        "lines": [
+          "Rasgas el cielo de parte a parte",
+          "y a mí me rozas como el aire.",
+          "Yo, toda la vida queriendo subir,",
+          "y tú bajando,",
+          "bajando a por mí."
+        ]
+      },
+      {
+        "lines": [
+          "Juan hablaba del más fuerte",
+          "a la orilla del Jordán.",
+          "Llegó Jesús de Nazaret",
+          "y se dejó bautizar."
+        ]
+      },
+      {
+        "lines": [
+          "Al salir del agua vio",
+          "cómo el cielo se rasgaba.",
+          "Vio al Espíritu de Dios",
+          "bajar como una paloma."
+        ]
+      },
+      {
+        "lines": [
+          "Y una voz desde lo alto,",
+          "«Tú eres mi Hijo amado».",
+          "Yo mirando a las montañas",
+          "y tú con los pies mojados."
+        ]
+      },
+      {
+        "lines": [
+          "Rasgas el cielo de parte a parte",
+          "y a mí me rozas como el aire.",
+          "Yo, toda la vida queriendo subir,",
+          "y tú bajando,",
+          "bajando a por mí."
+        ]
+      },
+      {
+        "lines": [
+          "Un grito en la cruz.",
+          "En el templo,",
+          "de arriba abajo,",
+          "se rasgó el velo."
+        ]
+      },
+      {
+        "lines": [
+          "Y un centurión,",
+          "al verle morir,",
+          "le dio la razón al cielo."
+        ]
+      },
+      {
+        "lines": [
+          "Rasgas el cielo de parte a parte",
+          "y a mí me rozas como el aire.",
+          "Yo, toda la vida queriendo subir,",
+          "y tú bajando,",
+          "bajando a por mí."
+        ]
+      },
+      {
+        "lines": [
+          "Rasgas el cielo de parte a parte",
+          "y a mí me rozas como el aire.",
+          "Yo, toda la vida queriendo subir,",
+          "y tú bajando,",
+          "bajando a por mí."
+        ]
+      },
+      {
+        "lines": [
+          "Volví a abrir la ventana",
+          "para mirar al cielo.",
+          "Y estabas a mi lado,",
+          "mirando desde dentro."
+        ]
+      }
+    ],
+    "chordsPdfPublicPath": null
+  }
+}

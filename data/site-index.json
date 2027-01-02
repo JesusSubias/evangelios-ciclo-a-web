@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-26T08:06:00.000Z",
-  "cutoff": "2027-01-03",
+  "generatedAt": "2027-01-02T08:35:05.903Z",
+  "cutoff": "2027-01-10",
   "title": "Evangelios del domingo",
   "bibleContent": {
     "kind": "summary",
@@ -12,12 +12,12 @@
     "audioPolicy": "mp3/m4a/mp4/opus publicados; WAV reservado como master opcional"
   },
   "summary": {
-    "cycleEntries": 58,
-    "songRecords": 63,
-    "cycleAudioFound": 58,
+    "cycleEntries": 59,
+    "songRecords": 64,
+    "cycleAudioFound": 59,
     "cycleAudioMissing": 0,
-    "imagesFound": 58,
-    "editorialImagesFound": 58,
+    "imagesFound": 59,
+    "editorialImagesFound": 59,
     "chordPdfsFound": 0
   },
   "missing": {
@@ -526,6 +526,14 @@
       "targetDate": "2027-01-03",
       "includedInCycle": true,
       "audioPublicPath": "assets/audio/2027-01-03-para-no-saber-hablar.mp3",
+      "chordsPdfPublicPath": null
+    },
+    {
+      "index": 64,
+      "title": "Schízō",
+      "targetDate": "2027-01-10",
+      "includedInCycle": true,
+      "audioPublicPath": "assets/audio/2027-01-10-schizo.mp3",
       "chordsPdfPublicPath": null
     }
   ],
@@ -1779,10 +1787,35 @@
         "title": "Para no saber hablar",
         "audioPublicPath": "assets/audio/2027-01-03-para-no-saber-hablar.mp3"
       }
+    },
+    {
+      "id": "2027-01-10",
+      "index": 59,
+      "isoDate": "2027-01-10",
+      "dateLabel": "10 de enero de 2027",
+      "denomination": "Bautismo del Señor",
+      "fullTitle": "Domingo 10 de enero de 2027 - Bautismo del Señor - Ciclo B",
+      "cycle": "B",
+      "cycleYear": "2026-2027",
+      "season": "Navidad",
+      "refs": "Mc 1, 7-11",
+      "image": {
+        "publicPath": "assets/images/editorial/2027-01-10-schizo.png",
+        "variant": "editorial",
+        "fit": "contain",
+        "textTranscript": "«Toda la vida esperando una señal del cielo… ¡y justo se me cruza una paloma!». «ELIMINAR DISTRACCIONES».",
+        "alt": "Un fotógrafo rodea en su tableta la paloma blanca que se ha cruzado entre el río y un cielo iluminado. Está a punto de borrarla."
+      },
+      "meetingAvailable": true,
+      "payloadPath": "data/entries/2027-01-10.json",
+      "song": {
+        "title": "Schízō",
+        "audioPublicPath": "assets/audio/2027-01-10-schizo.mp3"
+      }
     }
   ],
   "dataArchitecture": {
     "strategy": "index-plus-entry-payloads",
-    "entryPayloadCount": 58
+    "entryPayloadCount": 59
   }
 }
